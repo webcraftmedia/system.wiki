@@ -1,7 +1,7 @@
 LIB\lib_jscss
 ===============
 
-
+js+css lib Class provided by System to provide js+css libs.
 
 
 
@@ -23,9 +23,9 @@ Methods
 
 ### js_path
 
-    mixed LIB\lib_jscss::js_path()
+    string LIB\lib_jscss::js_path()
 
-
+Get js lib include path
 
 
 
@@ -37,9 +37,9 @@ Methods
 
 ### css_path
 
-    mixed LIB\lib_jscss::css_path()
+    string LIB\lib_jscss::css_path()
 
-
+Get Css lib include path
 
 
 
@@ -51,9 +51,9 @@ Methods
 
 ### php
 
-    mixed LIB\lib::php()
+    boolean LIB\lib::php()
 
-
+Call php lib include
 
 
 
@@ -66,9 +66,9 @@ Methods
 
 ### css
 
-    mixed LIB\lib::css()
+    string LIB\lib::css()
 
-
+Call css lib include
 
 
 
@@ -81,9 +81,9 @@ Methods
 
 ### js
 
-    mixed LIB\lib::js()
+    string LIB\lib::js()
 
-
+Call js lib include
 
 
 
@@ -96,9 +96,9 @@ Methods
 
 ### version
 
-    mixed LIB\lib::version()
+    string LIB\lib::version()
 
-
+Default Version for every lib if not overritten by derived class
 
 
 

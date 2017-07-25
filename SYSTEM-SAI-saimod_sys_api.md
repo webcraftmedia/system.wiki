@@ -1,7 +1,7 @@
 SYSTEM\SAI\saimod_sys_api
 ===============
 
-
+saimod_sys_api Class provided by System as saimod to manage the system_api table
 
 
 
@@ -22,9 +22,9 @@ Methods
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_api
 
-    mixed SYSTEM\SAI\saimod_sys_api::sai_mod__SYSTEM_SAI_saimod_sys_api()
+    string SYSTEM\SAI\saimod_sys_api::sai_mod__SYSTEM_SAI_saimod_sys_api()
 
-
+Generate the HTML for the Saimods startpage
 
 
 
@@ -36,9 +36,9 @@ Methods
 
 ### sai_mod__system_sai_saimod_sys_api_action_list
 
-    mixed SYSTEM\SAI\saimod_sys_api::sai_mod__system_sai_saimod_sys_api_action_list($group)
+    string SYSTEM\SAI\saimod_sys_api::sai_mod__system_sai_saimod_sys_api_action_list(integer $group)
 
-
+Generate the HTML for the List of API Entries
 
 
 
@@ -47,15 +47,15 @@ Methods
 
 
 #### Arguments
-* $group **mixed**
+* $group **integer** - &lt;p&gt;Group Filter of the List&lt;/p&gt;
 
 
 
 ### sai_mod__system_sai_saimod_sys_api_action_deletedialog
 
-    mixed SYSTEM\SAI\saimod_sys_api::sai_mod__system_sai_saimod_sys_api_action_deletedialog($ID, $group)
+    string SYSTEM\SAI\saimod_sys_api::sai_mod__system_sai_saimod_sys_api_action_deletedialog(integer $ID, integer $group)
 
-
+Generate the HTML for the Delete Dialog of a API Entry
 
 
 
@@ -64,16 +64,16 @@ Methods
 
 
 #### Arguments
-* $ID **mixed**
-* $group **mixed**
+* $ID **integer** - &lt;p&gt;ID of the Entry&lt;/p&gt;
+* $group **integer** - &lt;p&gt;Group id of the Entry&lt;/p&gt;
 
 
 
 ### sai_mod__system_sai_saimod_sys_api_action_newdialog
 
-    mixed SYSTEM\SAI\saimod_sys_api::sai_mod__system_sai_saimod_sys_api_action_newdialog()
+    string SYSTEM\SAI\saimod_sys_api::sai_mod__system_sai_saimod_sys_api_action_newdialog()
 
-
+Generate the HTML for the New Dialog for a API Entry
 
 
 
@@ -85,9 +85,9 @@ Methods
 
 ### sai_mod__system_sai_saimod_sys_api_action_addcall
 
-    mixed SYSTEM\SAI\saimod_sys_api::sai_mod__system_sai_saimod_sys_api_action_addcall($ID, $group, $type, $parentID, $parentValue, $name, $verify)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_api::sai_mod__system_sai_saimod_sys_api_action_addcall(integer $ID, integer $group, integer $type, integer $parentID, string $parentValue, string $name, string $verify)
 
-
+Add a new API Entry
 
 
 
@@ -96,21 +96,21 @@ Methods
 
 
 #### Arguments
-* $ID **mixed**
-* $group **mixed**
-* $type **mixed**
-* $parentID **mixed**
-* $parentValue **mixed**
-* $name **mixed**
-* $verify **mixed**
+* $ID **integer** - &lt;p&gt;ID of the Entry&lt;/p&gt;
+* $group **integer** - &lt;p&gt;Group id of the Entry&lt;/p&gt;
+* $type **integer** - &lt;p&gt;Type of the new Entry&lt;/p&gt;
+* $parentID **integer** - &lt;p&gt;Parent id of the new Entry&lt;/p&gt;
+* $parentValue **string** - &lt;p&gt;Parent Valze of the new Entry&lt;/p&gt;
+* $name **string** - &lt;p&gt;Name of the new Entry&lt;/p&gt;
+* $verify **string** - &lt;p&gt;Verifiername of the new Entry&lt;/p&gt;
 
 
 
 ### sai_mod__system_sai_saimod_sys_api_action_deletecall
 
-    mixed SYSTEM\SAI\saimod_sys_api::sai_mod__system_sai_saimod_sys_api_action_deletecall($ID, $group)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_api::sai_mod__system_sai_saimod_sys_api_action_deletecall(integer $ID, integer $group)
 
-
+Delete a API Entry
 
 
 
@@ -119,16 +119,16 @@ Methods
 
 
 #### Arguments
-* $ID **mixed**
-* $group **mixed**
+* $ID **integer** - &lt;p&gt;ID of the Entry&lt;/p&gt;
+* $group **integer** - &lt;p&gt;Group id of the Entry&lt;/p&gt;
 
 
 
 ### type_names
 
-    mixed SYSTEM\SAI\saimod_sys_api::type_names($type)
+    string SYSTEM\SAI\saimod_sys_api::type_names(integer $type)
 
-
+Internal Function to decode Types to Strings
 
 
 
@@ -137,15 +137,15 @@ Methods
 
 
 #### Arguments
-* $type **mixed**
+* $type **integer** - &lt;p&gt;Type of the Page Entry&lt;/p&gt;
 
 
 
 ### tablerow_class
 
-    mixed SYSTEM\SAI\saimod_sys_api::tablerow_class($flag)
+    string SYSTEM\SAI\saimod_sys_api::tablerow_class(integer $flag)
 
-
+Internal Function to generate api row classes
 
 
 
@@ -154,15 +154,16 @@ Methods
 
 
 #### Arguments
-* $flag **mixed**
+* $flag **integer** - &lt;p&gt;Flag of the API Entry&lt;/p&gt;
 
 
 
 ### html_li_menu
 
-    mixed SYSTEM\SAI\SaiModule::html_li_menu()
+    string SYSTEM\SAI\SaiModule::html_li_menu()
 
-
+Generate the <li> menu for the Saimod
+Override this
 
 
 
@@ -175,11 +176,11 @@ Methods
 
 ### right_public
 
-    mixed SYSTEM\SAI\SaiModule::right_public()
+    boolean SYSTEM\SAI\SaiModule::right_public()
 
+Check public state for the Saimod.
 
-
-
+Override this
 
 * Visibility: **public**
 * This method is **static**.
@@ -190,11 +191,11 @@ Methods
 
 ### right_right
 
-    mixed SYSTEM\SAI\SaiModule::right_right()
+    boolean SYSTEM\SAI\SaiModule::right_right()
 
+Check rights for the Saimod.
 
-
-
+Override this
 
 * Visibility: **public**
 * This method is **static**.
@@ -205,9 +206,9 @@ Methods
 
 ### css
 
-    mixed SYSTEM\SAI\saimod_sys_api::css()
+    array SYSTEM\SAI\saimod_sys_api::css()
 
-
+Get all css System Paths required for this Saimod
 
 
 
@@ -219,9 +220,9 @@ Methods
 
 ### js
 
-    mixed SYSTEM\SAI\saimod_sys_api::js()
+    array SYSTEM\SAI\saimod_sys_api::js()
 
-
+Get all js System Paths required for this Saimod
 
 
 
@@ -233,24 +234,39 @@ Methods
 
 ### get_apigroup
 
-    mixed SYSTEM\API\api_default::get_apigroup()
+    integer SYSTEM\API\api_default_interface::get_apigroup()
 
-
+API Group function - implement this function and return the Groupnumber
 
 
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [SYSTEM\API\api_default](SYSTEM-API-api_default)
+* This method is defined by [SYSTEM\API\api_default_interface](SYSTEM-API-api_default_interface)
+
+
+
+
+### get_default_state
+
+    string SYSTEM\API\api_default_interface::get_default_state()
+
+API Default State function - implement this function and return the String of the default-state
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_default_interface](SYSTEM-API-api_default_interface)
 
 
 
 
 ### get_class
 
-    mixed SYSTEM\API\api_default::get_class($params)
+    string SYSTEM\API\api_default::get_class()
 
-
+API Class function - implement this function and return the Classname
 
 
 
@@ -258,53 +274,50 @@ Methods
 * This method is **static**.
 * This method is defined by [SYSTEM\API\api_default](SYSTEM-API-api_default)
 
-
-#### Arguments
-* $params **mixed**
 
 
 
 ### get_params
 
-    mixed SYSTEM\API\api_default::get_params($params)
+    array SYSTEM\SAI\SaiModule::get_params(array $params)
 
-
+Fixes Classnames for sai postfield
 
 
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [SYSTEM\API\api_default](SYSTEM-API-api_default)
+* This method is defined by [SYSTEM\SAI\SaiModule](SYSTEM-SAI-SaiModule)
 
 
 #### Arguments
-* $params **mixed**
+* $params **array** - &lt;p&gt;Params to be corrected&lt;/p&gt;
 
 
 
 ### default_page
 
-    mixed SYSTEM\API\api_default::default_page($_escaped_fragment_)
+    string SYSTEM\API\api_default_interface::default_page(string $_escaped_fragment_)
 
-
+API Default Page function - implement this function and return the Default Page
 
 
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [SYSTEM\API\api_default](SYSTEM-API-api_default)
+* This method is defined by [SYSTEM\API\api_default_interface](SYSTEM-API-api_default_interface)
 
 
 #### Arguments
-* $_escaped_fragment_ **mixed**
+* $_escaped_fragment_ **string** - &lt;p&gt;Fragment from Hashbang Crawling&lt;/p&gt;
 
 
 
 ### static__escaped_fragment_
 
-    mixed SYSTEM\API\api_default::static__escaped_fragment_($_escaped_fragment_)
+    string SYSTEM\API\api_default::static__escaped_fragment_(string $_escaped_fragment_)
 
-
+Static Call handler for Hashbang-Crawling Requests
 
 
 
@@ -314,30 +327,15 @@ Methods
 
 
 #### Arguments
-* $_escaped_fragment_ **mixed**
-
-
-
-### get_default_state
-
-    mixed SYSTEM\API\api_default::get_default_state()
-
-
-
-
-
-* Visibility: **public**
-* This method is **static**.
-* This method is defined by [SYSTEM\API\api_default](SYSTEM-API-api_default)
-
+* $_escaped_fragment_ **string** - &lt;p&gt;Hashbang-Encoded State&lt;/p&gt;
 
 
 
 ### call_cron
 
-    mixed SYSTEM\API\api_system::call_cron()
+    \SYSTEM\API\JSON SYSTEM\API\api_system::call_cron()
 
-
+System run Cron Call
 
 
 
@@ -350,9 +348,9 @@ Methods
 
 ### call_text
 
-    mixed SYSTEM\API\api_system::call_text($request, $lang)
+    \SYSTEM\API\JSON SYSTEM\API\api_system::call_text(mixed $request, \SYSTEM\API\lang $lang)
 
-
+System Text Request Call
 
 
 
@@ -362,16 +360,16 @@ Methods
 
 
 #### Arguments
-* $request **mixed**
-* $lang **mixed**
+* $request **mixed** - &lt;p&gt;Request String for Text API&lt;/p&gt;
+* $lang **SYSTEM\API\lang** - &lt;p&gt;Request Language for given text&lt;/p&gt;
 
 
 
 ### call_files
 
-    mixed SYSTEM\API\api_system::call_files($cat, $id)
+    mixed SYSTEM\API\api_system::call_files(string $cat, string $id)
 
-
+System File Request Call
 
 
 
@@ -381,16 +379,16 @@ Methods
 
 
 #### Arguments
-* $cat **mixed**
-* $id **mixed**
+* $cat **string** - &lt;p&gt;File category&lt;/p&gt;
+* $id **string** - &lt;p&gt;File name&lt;/p&gt;
 
 
 
 ### call_pages
 
-    mixed SYSTEM\API\api_system::call_pages($group, $state)
+    mixed SYSTEM\API\api_system::call_pages(integer $group, string $state)
 
-
+System State-Pages Request Call
 
 
 
@@ -400,16 +398,16 @@ Methods
 
 
 #### Arguments
-* $group **mixed**
-* $state **mixed**
+* $group **integer** - &lt;p&gt;Page Group for Statesystem&lt;/p&gt;
+* $state **string** - &lt;p&gt;Full name of the State.&lt;/p&gt;
 
 
 
 ### static__lang
 
-    mixed SYSTEM\API\api_system::static__lang($lang)
+    null SYSTEM\API\api_system::static__lang(\SYSTEM\API\lang $lang)
 
-
+Static Call to change Language for the current Session/User
 
 
 
@@ -419,15 +417,15 @@ Methods
 
 
 #### Arguments
-* $lang **mixed**
+* $lang **SYSTEM\API\lang** - &lt;p&gt;Language requested&lt;/p&gt;
 
 
 
 ### static__result
 
-    mixed SYSTEM\API\api_system::static__result($result)
+    null SYSTEM\API\api_system::static__result(\SYSTEM\API\result $result)
 
-
+Static Call to change Result-Type for the current Session/User
 
 
 
@@ -437,15 +435,15 @@ Methods
 
 
 #### Arguments
-* $result **mixed**
+* $result **SYSTEM\API\result** - &lt;p&gt;Resulttype&lt;/p&gt;
 
 
 
 ### static__
 
-    mixed SYSTEM\API\api_system::static__($_)
+    null SYSTEM\API\api_system::static__(mixed $_)
 
-
+Static Time-Parameter _ Call to avoid caching and API Errors for JS requests
 
 
 
@@ -455,15 +453,15 @@ Methods
 
 
 #### Arguments
-* $_ **mixed**
+* $_ **mixed** - &lt;p&gt;Anticaching Parameter of some Browsers&lt;/p&gt;
 
 
 
 ### call_bug
 
-    mixed SYSTEM\API\api_system::call_bug($message, $data)
+    null SYSTEM\API\api_system::call_bug(string $message, \SYSTEM\API\JSON $data)
 
-
+API Bug Call to report Bugs
 
 
 
@@ -473,16 +471,16 @@ Methods
 
 
 #### Arguments
-* $message **mixed**
-* $data **mixed**
+* $message **string** - &lt;p&gt;Bugreport Message&lt;/p&gt;
+* $data **SYSTEM\API\JSON** - &lt;p&gt;Bugreport Data&lt;/p&gt;
 
 
 
 ### call_cache
 
-    mixed SYSTEM\API\api_system::call_cache($id, $ident)
+    mixed SYSTEM\API\api_system::call_cache(integer $id, \SYSTEM\API\sha1 $ident)
 
-
+API Cache Call to request cached Data (usually js and css)
 
 
 
@@ -492,16 +490,16 @@ Methods
 
 
 #### Arguments
-* $id **mixed**
-* $ident **mixed**
+* $id **integer** - &lt;p&gt;Cache id to be queried&lt;/p&gt;
+* $ident **SYSTEM\API\sha1** - &lt;p&gt;Cache ident to be queried&lt;/p&gt;
 
 
 
 ### call_account_action_login
 
-    mixed SYSTEM\API\api_login::call_account_action_login($username, $password_sha, $password_md5)
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_login(string $username, \SYSTEM\API\sha1 $password_sha1, \SYSTEM\API\lang $locale)
 
-
+System Account Login
 
 
 
@@ -511,17 +509,17 @@ Methods
 
 
 #### Arguments
-* $username **mixed**
-* $password_sha **mixed**
-* $password_md5 **mixed**
+* $username **string** - &lt;p&gt;Username&lt;/p&gt;
+* $password_sha1 **SYSTEM\API\sha1** - &lt;p&gt;User Password SHA1 String&lt;/p&gt;
+* $locale **SYSTEM\API\lang** - &lt;p&gt;Locale which the User wants to login with&lt;/p&gt;
 
 
 
 ### call_account_action_logout
 
-    mixed SYSTEM\API\api_login::call_account_action_logout()
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_logout()
 
-
+System Account Logout
 
 
 
@@ -534,9 +532,9 @@ Methods
 
 ### call_account_action_isloggedin
 
-    mixed SYSTEM\API\api_login::call_account_action_isloggedin()
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_isloggedin()
 
-
+System Account isloggedin check
 
 
 
@@ -549,9 +547,9 @@ Methods
 
 ### call_account_action_check
 
-    mixed SYSTEM\API\api_login::call_account_action_check($rightid)
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_check(integer $rightid)
 
-
+System Account Right Check
 
 
 
@@ -561,15 +559,15 @@ Methods
 
 
 #### Arguments
-* $rightid **mixed**
+* $rightid **integer** - &lt;p&gt;RightID of the right to be checked&lt;/p&gt;
 
 
 
 ### call_account_action_create
 
-    mixed SYSTEM\API\api_login::call_account_action_create($username, $password_sha, $email, $locale)
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_create(string $username, \SYSTEM\API\sha1 $password_sha1, \SYSTEM\API\email $email, \SYSTEM\API\lang $locale)
 
-
+System Account Create
 
 
 
@@ -579,9 +577,97 @@ Methods
 
 
 #### Arguments
-* $username **mixed**
-* $password_sha **mixed**
-* $email **mixed**
-* $locale **mixed**
+* $username **string** - &lt;p&gt;Username&lt;/p&gt;
+* $password_sha1 **SYSTEM\API\sha1** - &lt;p&gt;User Password SHA1 String&lt;/p&gt;
+* $email **SYSTEM\API\email** - &lt;p&gt;Email of the new User&lt;/p&gt;
+* $locale **SYSTEM\API\lang** - &lt;p&gt;Locale which the User wants to register or null for default language&lt;/p&gt;
+
+
+
+### call_account_action_confirm_email
+
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_confirm_email()
+
+System Account Request Confirm EMail Token
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_login](SYSTEM-API-api_login)
+
+
+
+
+### call_account_action_confirm
+
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_confirm(string $token)
+
+System Account Confirm Tokens
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_login](SYSTEM-API-api_login)
+
+
+#### Arguments
+* $token **string** - &lt;p&gt;Token to do specifics with your Account&lt;/p&gt;
+
+
+
+### call_account_action_reset_password
+
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_reset_password(string $username)
+
+System Account Request Reset Password Token
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_login](SYSTEM-API-api_login)
+
+
+#### Arguments
+* $username **string** - &lt;p&gt;Username&lt;/p&gt;
+
+
+
+### call_account_action_change_password
+
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_change_password(string $old_password_sha1, string $new_password_sha1)
+
+System Account Change Password
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_login](SYSTEM-API-api_login)
+
+
+#### Arguments
+* $old_password_sha1 **string** - &lt;p&gt;Users Old Password SHA1 String&lt;/p&gt;
+* $new_password_sha1 **string** - &lt;p&gt;Users New Password SHA1 String&lt;/p&gt;
+
+
+
+### call_account_action_change_email
+
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_change_email(string $new_email)
+
+System Account Request Change EMail Token
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_login](SYSTEM-API-api_login)
+
+
+#### Arguments
+* $new_email **string** - &lt;p&gt;Users new EMail Address&lt;/p&gt;
 
 

@@ -1,7 +1,7 @@
 SYSTEM\SECURITY\User
 ===============
 
-
+User Class provided by System to manage website user session values
 
 
 
@@ -21,7 +21,7 @@ Properties
 
     public mixed $id = NULL
 
-
+int user id
 
 
 
@@ -32,7 +32,7 @@ Properties
 
     public mixed $username = NULL
 
-
+string username
 
 
 
@@ -43,62 +43,29 @@ Properties
 
     public mixed $email = NULL
 
-
-
-
-
-* Visibility: **public**
-
-
-### $creationDate
-
-    public mixed $creationDate = NULL
-
-
+string email
 
 
 
 * Visibility: **public**
 
 
-### $lastLoginDate
+### $joindate
 
-    public mixed $lastLoginDate = NULL
+    public mixed $joindate = NULL
 
-
-
-
-
-* Visibility: **public**
-
-
-### $lastLoginIP
-
-    public mixed $lastLoginIP = NULL
-
-
+int user join date
 
 
 
 * Visibility: **public**
 
 
-### $passwordWrongCount
+### $last_active
 
-    public mixed $passwordWrongCount = NULL
+    public mixed $last_active = NULL
 
-
-
-
-
-* Visibility: **public**
-
-
-### $rights
-
-    public mixed $rights = NULL
-
-
+int users last active
 
 
 
@@ -109,49 +76,22 @@ Properties
 
     public mixed $locale = NULL
 
-
-
-
-
-* Visibility: **public**
-
-
-### $base_url
-
-    public mixed $base_url = NULL
-
-
+string users language
 
 
 
 * Visibility: **public**
 
 
-Methods
--------
+### $email_confirmed
 
+    public mixed $email_confirmed = NULL
 
-### __construct
-
-    mixed SYSTEM\SECURITY\User::__construct($id, $username, $email, $creationDate, $lastLoginDate, $lastLoginIP, $passwordWrongCount, $rights, $locale, $base_url)
-
-
+bool users email confirm status
 
 
 
 * Visibility: **public**
 
-
-#### Arguments
-* $id **mixed**
-* $username **mixed**
-* $email **mixed**
-* $creationDate **mixed**
-* $lastLoginDate **mixed**
-* $lastLoginIP **mixed**
-* $passwordWrongCount **mixed**
-* $rights **mixed**
-* $locale **mixed**
-* $base_url **mixed**
 
 

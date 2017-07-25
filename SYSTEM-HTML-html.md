@@ -1,7 +1,7 @@
 SYSTEM\HTML\html
 ===============
 
-
+HTML Class provided by System to generate common HTML tags.
 
 
 
@@ -21,9 +21,9 @@ Methods
 
 ### link
 
-    mixed SYSTEM\HTML\html::link($href, $rel, $type)
+    string SYSTEM\HTML\html::link(string $href, string $rel, string $type)
 
-
+Generate <link> tag
 
 
 
@@ -32,17 +32,17 @@ Methods
 
 
 #### Arguments
-* $href **mixed**
-* $rel **mixed**
-* $type **mixed**
+* $href **string** - &lt;p&gt;href attribute&lt;/p&gt;
+* $rel **string** - &lt;p&gt;rel attribute&lt;/p&gt;
+* $type **string** - &lt;p&gt;type attribute&lt;/p&gt;
 
 
 
 ### script
 
-    mixed SYSTEM\HTML\html::script($src, $type, $rel, $language, $script)
+    string SYSTEM\HTML\html::script(string $src, string $type, string $rel, string $script)
 
-
+Generate <script> tag
 
 
 
@@ -51,19 +51,18 @@ Methods
 
 
 #### Arguments
-* $src **mixed**
-* $type **mixed**
-* $rel **mixed**
-* $language **mixed**
-* $script **mixed**
+* $src **string** - &lt;p&gt;src attribute&lt;/p&gt;
+* $type **string** - &lt;p&gt;type attribute&lt;/p&gt;
+* $rel **string** - &lt;p&gt;rel attribute&lt;/p&gt;
+* $script **string** - &lt;p&gt;script contents&lt;/p&gt;
 
 
 
 ### style
 
-    mixed SYSTEM\HTML\html::style($style)
+    string SYSTEM\HTML\html::style(string $style)
 
-
+Generate <style> tag
 
 
 
@@ -72,6 +71,6 @@ Methods
 
 
 #### Arguments
-* $style **mixed**
+* $style **string** - &lt;p&gt;style contents&lt;/p&gt;
 
 

@@ -1,7 +1,7 @@
 SYSTEM\SQL\system_api
 ===============
 
-
+system_api Class provided by System to describe system_api table
 
 
 

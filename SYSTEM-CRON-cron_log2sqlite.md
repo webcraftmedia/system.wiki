@@ -1,15 +1,14 @@
 SYSTEM\CRON\cron_log2sqlite
 ===============
 
-
+Conjob Class provided by System to extract Logentries into sqlite files.
 
 
 
 
 * Class name: cron_log2sqlite
 * Namespace: SYSTEM\CRON
-* Parent class: [SYSTEM\CRON\cronjob](SYSTEM-CRON-cronjob)
-
+* This class implements: [SYSTEM\CRON\cronjob](SYSTEM-CRON-cronjob)
 
 
 
@@ -22,9 +21,9 @@ Methods
 
 ### run
 
-    mixed SYSTEM\CRON\cronjob::run()
+    integer SYSTEM\CRON\cronjob::run()
 
-
+Run the Cronjob and execute its task
 
 
 

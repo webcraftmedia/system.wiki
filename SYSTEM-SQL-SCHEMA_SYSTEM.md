@@ -1,7 +1,7 @@
 SYSTEM\SQL\SCHEMA_SYSTEM
 ===============
 
-
+SCHEMA_SYSTEM Class provided by System to install the Database Schema for system
 
 
 
@@ -22,9 +22,9 @@ Methods
 
 ### get_class
 
-    mixed SYSTEM\SQL\SCHEMA_SYSTEM::get_class()
+    string SYSTEM\SQL\SCHEMA_SYSTEM::get_class()
 
-
+Get Classname of the QQ
 
 
 
@@ -36,9 +36,9 @@ Methods
 
 ### files_pgsql
 
-    mixed SYSTEM\SQL\SCHEMA_SYSTEM::files_pgsql()
+    array SYSTEM\SQL\SCHEMA_SYSTEM::files_pgsql()
 
-
+Get paths of PostgreSQL compatible sql files
 
 
 
@@ -50,9 +50,9 @@ Methods
 
 ### files_mysql
 
-    mixed SYSTEM\SQL\SCHEMA_SYSTEM::files_mysql()
+    array SYSTEM\SQL\SCHEMA_SYSTEM::files_mysql()
 
-
+Get paths of MYSQL compatible sql files
 
 
 
@@ -64,9 +64,10 @@ Methods
 
 ### QI
 
-    mixed SYSTEM\DB\QI::QI($dbinfo)
+    array SYSTEM\DB\QI::QI(\SYSTEM\DB\DBINFO $dbinfo)
 
-
+Executes stored action by calling either files_pgsql() or files_mysql()
+of inherting class
 
 
 
@@ -76,6 +77,6 @@ Methods
 
 
 #### Arguments
-* $dbinfo **mixed**
+* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
 
 

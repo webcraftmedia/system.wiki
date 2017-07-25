@@ -1,9 +1,9 @@
 SYSTEM\SECURITY\RIGHTS
 ===============
 
+Rights Class provided by System to define system rights.
 
-
-
+Extend this class for your own.
 
 
 * Class name: RIGHTS

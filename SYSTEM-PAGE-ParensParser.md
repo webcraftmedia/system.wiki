@@ -1,7 +1,7 @@
 SYSTEM\PAGE\ParensParser
 ===============
 
-
+ParensParser Class provided by System to parse Statestring.
 
 
 
@@ -21,7 +21,7 @@ Properties
 
     protected mixed $stack = null
 
-
+something to keep track of parens nesting
 
 
 
@@ -32,7 +32,7 @@ Properties
 
     protected mixed $current = null
 
-
+current level
 
 
 
@@ -43,7 +43,7 @@ Properties
 
     protected mixed $string = null
 
-
+input string to parse
 
 
 
@@ -54,7 +54,7 @@ Properties
 
     protected mixed $position = null
 
-
+current character offset in string
 
 
 
@@ -65,7 +65,7 @@ Properties
 
     protected mixed $buffer_start = null
 
-
+start of text-buffer
 
 
 
@@ -78,9 +78,9 @@ Methods
 
 ### parse
 
-    mixed SYSTEM\PAGE\ParensParser::parse($string)
+    array SYSTEM\PAGE\ParensParser::parse(string $string)
 
-
+Parse the given string and split by () brackets and |
 
 
 
@@ -88,15 +88,15 @@ Methods
 
 
 #### Arguments
-* $string **mixed**
+* $string **string** - &lt;p&gt;String to be parsed&lt;/p&gt;
 
 
 
 ### push
 
-    mixed SYSTEM\PAGE\ParensParser::push()
+    null SYSTEM\PAGE\ParensParser::push()
 
-
+Internal Function to push onto the stack
 
 
 

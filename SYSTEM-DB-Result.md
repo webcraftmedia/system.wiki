@@ -1,7 +1,7 @@
 SYSTEM\DB\Result
 ===============
 
-
+Result Class provided by System to hold Database Query Result Ressources.
 
 
 
@@ -22,9 +22,9 @@ Methods
 
 ### count
 
-    mixed SYSTEM\DB\Result::count()
+    integer SYSTEM\DB\Result::count()
 
-
+Counts the Lines in the Resultset
 
 
 
@@ -36,9 +36,9 @@ Methods
 
 ### affectedRows
 
-    mixed SYSTEM\DB\Result::affectedRows()
+    integer SYSTEM\DB\Result::affectedRows()
 
-
+Counts the affected lines in the Resultset
 
 
 
@@ -50,9 +50,9 @@ Methods
 
 ### next
 
-    mixed SYSTEM\DB\Result::next($object)
+    array SYSTEM\DB\Result::next(boolean $object)
 
-
+Returns the next line in the Resultset
 
 
 
@@ -61,15 +61,15 @@ Methods
 
 
 #### Arguments
-* $object **mixed**
+* $object **boolean** - &lt;p&gt;Determines if the result will be an object or array&lt;/p&gt;
 
 
 
 ### seek
 
-    mixed SYSTEM\DB\Result::seek($row_number)
+    boolean SYSTEM\DB\Result::seek(integer $row_number)
 
-
+Seeks an amount of lines within the Resultset
 
 
 
@@ -78,15 +78,15 @@ Methods
 
 
 #### Arguments
-* $row_number **mixed**
+* $row_number **integer** - &lt;p&gt;Lines to seek over&lt;/p&gt;
 
 
 
 ### close
 
-    mixed SYSTEM\DB\Result::close()
+    null SYSTEM\DB\Result::close()
 
-
+Closes the Resultset
 
 
 

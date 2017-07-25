@@ -1,7 +1,7 @@
 SYSTEM\DB\QP
 ===============
 
-
+QQ Class provided by System to execute quick prepare statements.
 
 
 
@@ -21,9 +21,9 @@ Methods
 
 ### QQ
 
-    mixed SYSTEM\DB\QP::QQ($params, $dbinfo)
+    \SYSTEM\DB\Result SYSTEM\DB\QP::QQ(array $params, \SYSTEM\DB\DBINFO $dbinfo)
 
-
+Executes stored action and return Database Object
 
 
 
@@ -32,16 +32,16 @@ Methods
 
 
 #### Arguments
-* $params **mixed**
-* $dbinfo **mixed**
+* $params **array** - &lt;p&gt;Parameter passed to the prepare-query&lt;/p&gt;
+* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
 
 
 
 ### QA
 
-    mixed SYSTEM\DB\QP::QA($params, $dbinfo)
+    array SYSTEM\DB\QP::QA(array $params, \SYSTEM\DB\DBINFO $dbinfo)
 
-
+Executes stored action and return all Data found
 
 
 
@@ -50,16 +50,16 @@ Methods
 
 
 #### Arguments
-* $params **mixed**
-* $dbinfo **mixed**
+* $params **array** - &lt;p&gt;Parameter passed to the prepare-query&lt;/p&gt;
+* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
 
 
 
 ### Q1
 
-    mixed SYSTEM\DB\QP::Q1($params, $dbinfo)
+    array SYSTEM\DB\QP::Q1(array $params, \SYSTEM\DB\DBINFO $dbinfo)
 
-
+Executes stored action and return one line of Data found
 
 
 
@@ -68,25 +68,25 @@ Methods
 
 
 #### Arguments
-* $params **mixed**
-* $dbinfo **mixed**
+* $params **array** - &lt;p&gt;Parameter passed to the prepare-query&lt;/p&gt;
+* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
 
 
 
 ### QI
 
-    mixed SYSTEM\DB\QP::QI($params, $dbinfo)
+    boolean SYSTEM\DB\QP::QI(array $params, \SYSTEM\DB\DBINFO $dbinfo)
 
+Executes stored action and return Database Result Object.
 
-
-
+Use this function if the Result is either true or false (update/delete/insert)
 
 * Visibility: **public**
 * This method is **static**.
 
 
 #### Arguments
-* $params **mixed**
-* $dbinfo **mixed**
+* $params **array** - &lt;p&gt;Parameter passed to the prepare-query&lt;/p&gt;
+* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
 
 

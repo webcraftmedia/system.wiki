@@ -1,15 +1,14 @@
 SYSTEM\SAI\default_page
 ===============
 
-
+Sai default_page Class provided by System to construct the Sai Environment
 
 
 
 
 * Class name: default_page
 * Namespace: SYSTEM\SAI
-* Parent class: [SYSTEM\PAGE\Page](SYSTEM-PAGE-Page)
-
+* This class implements: [SYSTEM\PAGE\DefaultPage](SYSTEM-PAGE-DefaultPage)
 
 
 
@@ -22,9 +21,9 @@ Methods
 
 ### menu_sys
 
-    mixed SYSTEM\SAI\default_page::menu_sys()
+    string SYSTEM\SAI\default_page::menu_sys()
 
-
+Get the System Saimod Menu
 
 
 
@@ -36,9 +35,9 @@ Methods
 
 ### menu_proj
 
-    mixed SYSTEM\SAI\default_page::menu_proj()
+    string SYSTEM\SAI\default_page::menu_proj()
 
-
+Get the Users Saimod Menu
 
 
 
@@ -50,9 +49,9 @@ Methods
 
 ### menu_start
 
-    mixed SYSTEM\SAI\default_page::menu_start()
+    string SYSTEM\SAI\default_page::menu_start()
 
-
+Get the Start Saimod Menu
 
 
 
@@ -64,43 +63,61 @@ Methods
 
 ### css
 
-    mixed SYSTEM\SAI\default_page::css()
+    array SYSTEM\PAGE\DefaultPage::css()
+
+Css files to be loaded for this page
 
 
 
-
-
-* Visibility: **private**
+* Visibility: **public**
 * This method is **static**.
+* This method is defined by [SYSTEM\PAGE\DefaultPage](SYSTEM-PAGE-DefaultPage)
 
 
 
 
 ### js
 
-    mixed SYSTEM\SAI\default_page::js()
+    array SYSTEM\PAGE\DefaultPage::js()
+
+Js files to be loaded for this page
 
 
 
-
-
-* Visibility: **private**
+* Visibility: **public**
 * This method is **static**.
+* This method is defined by [SYSTEM\PAGE\DefaultPage](SYSTEM-PAGE-DefaultPage)
 
 
 
 
 ### html
 
-    mixed SYSTEM\PAGE\Page::html()
+    string SYSTEM\PAGE\DefaultPage::html()
 
-
+Html content of the page
 
 
 
 * Visibility: **public**
-* This method is **abstract**.
-* This method is defined by [SYSTEM\PAGE\Page](SYSTEM-PAGE-Page)
+* This method is defined by [SYSTEM\PAGE\DefaultPage](SYSTEM-PAGE-DefaultPage)
 
+
+
+
+### lang_menu
+
+    string SYSTEM\SAI\default_page::lang_menu(string $endpoint)
+
+generate the HTML for the Language Menu
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* $endpoint **string** - &lt;p&gt;Endpoint for the Language Menu&lt;/p&gt;
 
 

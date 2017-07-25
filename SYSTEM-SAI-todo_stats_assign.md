@@ -1,15 +1,14 @@
 SYSTEM\SAI\todo_stats_assign
 ===============
 
-
+todo_stats_assign Class provided by System to calculate assigned ToDo stats.
 
 
 
 
 * Class name: todo_stats_assign
 * Namespace: SYSTEM\SAI
-* Parent class: [SYSTEM\SAI\todo_stats](SYSTEM-SAI-todo_stats)
-
+* This class implements: [SYSTEM\SAI\todo_stats](SYSTEM-SAI-todo_stats)
 
 
 
@@ -22,9 +21,9 @@ Methods
 
 ### stats
 
-    mixed SYSTEM\SAI\todo_stats::stats()
+    \SYSTEM\SAI\todo_stats_data SYSTEM\SAI\todo_stats::stats()
 
-
+Calculate Function
 
 
 

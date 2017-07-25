@@ -1,7 +1,7 @@
 SYSTEM\DB\QQ
 ===============
 
-
+QQ Class provided by System to execute quick query statements.
 
 
 
@@ -21,9 +21,9 @@ Methods
 
 ### QQ
 
-    mixed SYSTEM\DB\QQ::QQ($dbinfo)
+    \SYSTEM\DB\Result SYSTEM\DB\QQ::QQ(\SYSTEM\DB\DBINFO $dbinfo)
 
-
+Executes stored action and return Database Object
 
 
 
@@ -32,15 +32,15 @@ Methods
 
 
 #### Arguments
-* $dbinfo **mixed**
+* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
 
 
 
 ### QA
 
-    mixed SYSTEM\DB\QQ::QA($dbinfo)
+    array SYSTEM\DB\QQ::QA(\SYSTEM\DB\DBINFO $dbinfo)
 
-
+Executes stored action and return all Data found
 
 
 
@@ -49,15 +49,15 @@ Methods
 
 
 #### Arguments
-* $dbinfo **mixed**
+* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
 
 
 
 ### Q1
 
-    mixed SYSTEM\DB\QQ::Q1($dbinfo)
+    array SYSTEM\DB\QQ::Q1(\SYSTEM\DB\DBINFO $dbinfo)
 
-
+Executes stored action and return one line of Data found
 
 
 
@@ -66,23 +66,23 @@ Methods
 
 
 #### Arguments
-* $dbinfo **mixed**
+* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
 
 
 
 ### QI
 
-    mixed SYSTEM\DB\QQ::QI($dbinfo)
+    boolean SYSTEM\DB\QQ::QI(\SYSTEM\DB\DBINFO $dbinfo)
 
+Executes stored action and return Database Result Object.
 
-
-
+Use this function if the Result is either true or false (update/delete/insert)
 
 * Visibility: **public**
 * This method is **static**.
 
 
 #### Arguments
-* $dbinfo **mixed**
+* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
 
 

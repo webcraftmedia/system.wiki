@@ -1,9 +1,9 @@
 SYSTEM\CONFIG\config_ids
 ===============
 
+ConfigID Class provided by System for System Environment Config IDs.
 
-
-
+Extend this class for your own purposes.
 
 
 * Class name: config_ids
@@ -154,6 +154,14 @@ Constants
 ### SYS_CRON_LOG2SQLITE_PATH
 
     const SYS_CRON_LOG2SQLITE_PATH = 30
+
+
+
+
+
+### SYS_CONFIG_PATH_CACHE
+
+    const SYS_CONFIG_PATH_CACHE = 31
 
 
 

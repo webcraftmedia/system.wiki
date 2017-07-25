@@ -1,15 +1,14 @@
 SYSTEM\LOG\error_handler_jsonoutput
 ===============
 
+Error handler Class provided by System to return the Error as JSON.
 
-
-
+Register this Handler as last one
 
 
 * Class name: error_handler_jsonoutput
 * Namespace: SYSTEM\LOG
-* Parent class: [SYSTEM\LOG\error_handler](SYSTEM-LOG-error_handler)
-
+* This class implements: [SYSTEM\LOG\error_handler](SYSTEM-LOG-error_handler)
 
 
 
@@ -22,9 +21,9 @@ Methods
 
 ### CALL
 
-    mixed SYSTEM\LOG\error_handler::CALL(\Exception $E, $thrown)
+    boolean SYSTEM\LOG\error_handler::CALL(\Exception $E, boolean $thrown)
 
-
+Call function to handle exceptions
 
 
 
@@ -34,22 +33,7 @@ Methods
 
 
 #### Arguments
-* $E **Exception**
-* $thrown **mixed**
-
-
-
-### MASK
-
-    mixed SYSTEM\LOG\error_handler::MASK()
-
-
-
-
-
-* Visibility: **public**
-* This method is **static**.
-* This method is defined by [SYSTEM\LOG\error_handler](SYSTEM-LOG-error_handler)
-
+* $E **Exception** - &lt;p&gt;Thrown Execption to be handled&lt;/p&gt;
+* $thrown **boolean** - &lt;p&gt;Was the Exception thrown?&lt;/p&gt;
 
 

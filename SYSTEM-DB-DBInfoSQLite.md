@@ -1,7 +1,7 @@
 SYSTEM\DB\DBInfoSQLite
 ===============
 
-
+DBInfoSQLite Class provided by System to hold SQLite File-Database Information.
 
 
 
@@ -22,7 +22,7 @@ Properties
 
     public mixed $m_database = null
 
-
+string Variable to store Database name
 
 
 
@@ -33,7 +33,7 @@ Properties
 
     public mixed $m_user = null
 
-
+string Variable to store Database user
 
 
 
@@ -44,7 +44,7 @@ Properties
 
     public mixed $m_password = null
 
-
+string Variable to store Database password
 
 
 
@@ -55,7 +55,7 @@ Properties
 
     public mixed $m_host = null
 
-
+string Variable to store Database host
 
 
 
@@ -66,7 +66,7 @@ Properties
 
     public mixed $m_port = null
 
-
+int Variable to store Database port
 
 
 
@@ -79,9 +79,9 @@ Methods
 
 ### __construct
 
-    mixed SYSTEM\DB\DBInfo::__construct($database, $user, $password, $host, $port)
+    mixed SYSTEM\DB\DBInfo::__construct(string $database, string $user, string $password, string $host, integer $port)
 
-
+Store Data upon Construction.
 
 
 
@@ -91,10 +91,10 @@ Methods
 
 
 #### Arguments
-* $database **mixed**
-* $user **mixed**
-* $password **mixed**
-* $host **mixed**
-* $port **mixed**
+* $database **string** - &lt;p&gt;Database name&lt;/p&gt;
+* $user **string** - &lt;p&gt;Database user&lt;/p&gt;
+* $password **string** - &lt;p&gt;Database password&lt;/p&gt;
+* $host **string** - &lt;p&gt;Database host&lt;/p&gt;
+* $port **integer** - &lt;p&gt;Database port&lt;/p&gt;
 
 

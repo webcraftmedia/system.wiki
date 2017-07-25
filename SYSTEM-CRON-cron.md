@@ -1,7 +1,7 @@
 SYSTEM\CRON\cron
 ===============
 
-
+Cron Class provided by System for Tasks occurring repeateadly.
 
 
 
@@ -21,9 +21,9 @@ Methods
 
 ### check
 
-    mixed SYSTEM\CRON\cron::check($class)
+    boolean SYSTEM\CRON\cron::check(\SYSTEM\CRON\class $class)
 
-
+Check if given Class is a compatible Cronjob
 
 
 
@@ -32,29 +32,46 @@ Methods
 
 
 #### Arguments
-* $class **mixed**
+* $class **SYSTEM\CRON\class** - &lt;p&gt;Cronclass extending cronjob&lt;/p&gt;
 
 
 
 ### run
 
-    mixed SYSTEM\CRON\cron::run()
+    \SYSTEM\CRON\JSON SYSTEM\CRON\cron::run()
 
-
+Run all registered Cronjobs if its time to do so.
 
 
 
 * Visibility: **public**
 * This method is **static**.
 
+
+
+
+### run_class
+
+    \SYSTEM\CRON\JSON SYSTEM\CRON\cron::run_class($class)
+
+Run a specific registered Cronjob by classname if its time to do so.
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* $class **mixed**
 
 
 
 ### next
 
-    mixed SYSTEM\CRON\cron::next($class)
+    \SYSTEM\CRON\time SYSTEM\CRON\cron::next(\SYSTEM\CRON\class $class)
 
-
+Determine next run of a given Cronjob
 
 
 
@@ -63,15 +80,15 @@ Methods
 
 
 #### Arguments
-* $class **mixed**
+* $class **SYSTEM\CRON\class** - &lt;p&gt;Cronjob class&lt;/p&gt;
 
 
 
 ### last
 
-    mixed SYSTEM\CRON\cron::last($class)
+    \SYSTEM\CRON\time SYSTEM\CRON\cron::last(\SYSTEM\CRON\class $class)
 
-
+Determine last run of a given Cronjob
 
 
 
@@ -80,15 +97,15 @@ Methods
 
 
 #### Arguments
-* $class **mixed**
+* $class **SYSTEM\CRON\class** - &lt;p&gt;Cronjob class&lt;/p&gt;
 
 
 
 ### status
 
-    mixed SYSTEM\CRON\cron::status($class, $status)
+    boolean SYSTEM\CRON\cron::status(\SYSTEM\CRON\class $class, integer $status)
 
-
+Updates the Status of a Cronjob
 
 
 
@@ -97,16 +114,16 @@ Methods
 
 
 #### Arguments
-* $class **mixed**
-* $status **mixed**
+* $class **SYSTEM\CRON\class** - &lt;p&gt;Cronjob class&lt;/p&gt;
+* $status **integer** - &lt;p&gt;Status to be written&lt;/p&gt;
 
 
 
 ### last_visit
 
-    mixed SYSTEM\CRON\cron::last_visit()
+    \SYSTEM\CRON\time SYSTEM\CRON\cron::last_visit()
 
-
+Determines the time when the System-Cronjobs were executed the last time.
 
 
 

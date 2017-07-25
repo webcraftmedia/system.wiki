@@ -1,32 +1,13 @@
 SYSTEM\LOG\JsonResult
 ===============
 
-
+JsonResult Class provided by System to return Data as JSON or MSGPACK.
 
 
 
 
 * Class name: JsonResult
 * Namespace: SYSTEM\LOG
-* Parent class: [SYSTEM\LOG\AbstractResult](SYSTEM-LOG-AbstractResult)
-
-
-
-Constants
-----------
-
-
-### JSONRESULT_OK
-
-    const JSONRESULT_OK = true
-
-
-
-
-
-### JSONRESULT_ERROR
-
-    const JSONRESULT_ERROR = false
 
 
 
@@ -40,62 +21,59 @@ Methods
 
 ### toString
 
-    mixed SYSTEM\LOG\AbstractResult::toString($json_array, $status, $start_time)
+    string SYSTEM\LOG\JsonResult::toString(array $json_array, boolean $status, integer $start_time)
 
-
+Retun JsonResult with data given by array
 
 
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [SYSTEM\LOG\AbstractResult](SYSTEM-LOG-AbstractResult)
 
 
 #### Arguments
-* $json_array **mixed**
-* $status **mixed**
-* $start_time **mixed**
+* $json_array **array** - &lt;p&gt;Data which should be included in the JSOn Result.&lt;/p&gt;
+* $status **boolean** - &lt;p&gt;true or false depending on success&lt;/p&gt;
+* $start_time **integer** - &lt;p&gt;To calculate Querytime - if Null System time is used.&lt;/p&gt;
 
 
 
 ### error
 
-    mixed SYSTEM\LOG\AbstractResult::error(\Exception $e)
+    string SYSTEM\LOG\JsonResult::error(\Exception $e)
 
-
+Retun JsonResult for given Exception
 
 
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [SYSTEM\LOG\AbstractResult](SYSTEM-LOG-AbstractResult)
 
 
 #### Arguments
-* $e **Exception**
+* $e **Exception** - &lt;p&gt;Exception to be convered.&lt;/p&gt;
 
 
 
 ### ok
 
-    mixed SYSTEM\LOG\AbstractResult::ok()
+    string SYSTEM\LOG\JsonResult::ok()
 
-
+Retun JsonResult with success status
 
 
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [SYSTEM\LOG\AbstractResult](SYSTEM-LOG-AbstractResult)
 
 
 
 
 ### fail
 
-    mixed SYSTEM\LOG\JsonResult::fail()
+    string SYSTEM\LOG\JsonResult::fail()
 
-
+Retun JsonResult with failure status
 
 
 

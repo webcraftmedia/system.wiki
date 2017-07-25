@@ -1,7 +1,7 @@
 SYSTEM\SQL\system_log
 ===============
 
-
+system_log Class provided by System to describe system_log table
 
 
 

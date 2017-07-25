@@ -1,7 +1,7 @@
 SYSTEM\SQL\system_user_to_rights
 ===============
 
-
+system_user_to_rights Class provided by System to describe system_user_to_rights table
 
 
 

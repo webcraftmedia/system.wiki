@@ -1,7 +1,7 @@
 SYSTEM\LOG\log
 ===============
 
-
+Log Class provided by System to manage log handlers.
 
 
 
@@ -31,7 +31,7 @@ Properties
 
     private mixed $handlers = array()
 
-
+array Variable to store all registred log handlers
 
 
 
@@ -45,9 +45,9 @@ Methods
 
 ### registerHandler
 
-    mixed SYSTEM\LOG\log::registerHandler($handler)
+    null SYSTEM\LOG\log::registerHandler(\SYSTEM\LOG\class $handler)
 
-
+Register a Log Handler
 
 
 
@@ -56,15 +56,15 @@ Methods
 
 
 #### Arguments
-* $handler **mixed**
+* $handler **SYSTEM\LOG\class** - &lt;p&gt;Classname of the handler to be registered&lt;/p&gt;
 
 
 
 ### call_handlers
 
-    mixed SYSTEM\LOG\log::call_handlers(\Exception $E, $thrown)
+    boolean SYSTEM\LOG\log::call_handlers(\Exception $E, boolean $thrown)
 
-
+Call handlers function upon error
 
 
 
@@ -73,16 +73,16 @@ Methods
 
 
 #### Arguments
-* $E **Exception**
-* $thrown **mixed**
+* $E **Exception** - &lt;p&gt;Thrown Execption to be handled&lt;/p&gt;
+* $thrown **boolean** - &lt;p&gt;Was the Exception thrown?&lt;/p&gt;
 
 
 
 ### __exception_handler
 
-    mixed SYSTEM\LOG\log::__exception_handler(\Exception $E, $thrown)
+    boolean SYSTEM\LOG\log::__exception_handler(\Exception $E, boolean $thrown)
 
-
+Exception Handler for System-log handling
 
 
 
@@ -91,16 +91,16 @@ Methods
 
 
 #### Arguments
-* $E **Exception**
-* $thrown **mixed**
+* $E **Exception** - &lt;p&gt;Thrown Execption to be handled&lt;/p&gt;
+* $thrown **boolean** - &lt;p&gt;Was the Exception thrown?&lt;/p&gt;
 
 
 
 ### __error_handler
 
-    mixed SYSTEM\LOG\log::__error_handler($code, $message, $file, $line, $thrown)
+    boolean SYSTEM\LOG\log::__error_handler(integer $code, string $message, string $file, string $line, boolean $thrown)
 
-
+Error Handler for System-log handling
 
 
 
@@ -109,19 +109,19 @@ Methods
 
 
 #### Arguments
-* $code **mixed**
-* $message **mixed**
-* $file **mixed**
-* $line **mixed**
-* $thrown **mixed**
+* $code **integer** - &lt;p&gt;Errorcode&lt;/p&gt;
+* $message **string** - &lt;p&gt;Error Message&lt;/p&gt;
+* $file **string** - &lt;p&gt;Error File&lt;/p&gt;
+* $line **string** - &lt;p&gt;Error File-Line&lt;/p&gt;
+* $thrown **boolean** - &lt;p&gt;Was the Error thrown?&lt;/p&gt;
 
 
 
 ### __shutdown_handler
 
-    mixed SYSTEM\LOG\log::__shutdown_handler($thrown)
+    boolean SYSTEM\LOG\log::__shutdown_handler(boolean $thrown)
 
-
+Shutdown Handler for System-log handling
 
 
 
@@ -130,15 +130,16 @@ Methods
 
 
 #### Arguments
-* $thrown **mixed**
+* $thrown **boolean** - &lt;p&gt;Was the Error thrown?&lt;/p&gt;
 
 
 
 ### __fatal_error_handler
 
-    mixed SYSTEM\LOG\log::__fatal_error_handler($bufferContent, $thrown)
+    string SYSTEM\LOG\log::__fatal_error_handler(string $bufferContent, boolean $thrown)
 
-
+Fatal Error Handler for System-log handling
+(unused - experimental)
 
 
 
@@ -147,7 +148,7 @@ Methods
 
 
 #### Arguments
-* $bufferContent **mixed**
-* $thrown **mixed**
+* $bufferContent **string** - &lt;p&gt;Website contens before sent to user&lt;/p&gt;
+* $thrown **boolean** - &lt;p&gt;Was the Error thrown?&lt;/p&gt;
 
 

@@ -1,14 +1,14 @@
 SYSTEM\CRON\cronjob
 ===============
 
+Conjob Class provided by System to derive from for custom Cronjobs.
 
 
 
 
-
-* Class name: cronjob
+* Interface name: cronjob
 * Namespace: SYSTEM\CRON
-
+* This is an **interface**
 
 
 
@@ -21,9 +21,9 @@ Methods
 
 ### run
 
-    mixed SYSTEM\CRON\cronjob::run()
+    integer SYSTEM\CRON\cronjob::run()
 
-
+Run the Cronjob and execute its task
 
 
 

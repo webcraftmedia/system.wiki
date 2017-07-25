@@ -1,7 +1,7 @@
 SYSTEM\CONFIG\config
 ===============
 
-
+Config Class provided by System for configuration of the System Environment.
 
 
 
@@ -21,7 +21,7 @@ Properties
 
     private mixed $config
 
-
+array Holding all the Config Data
 
 
 
@@ -35,9 +35,9 @@ Methods
 
 ### get
 
-    mixed SYSTEM\CONFIG\config::get($config_id)
+    mixed SYSTEM\CONFIG\config::get(integer $config_id)
 
-
+Get Config Setting
 
 
 
@@ -46,15 +46,15 @@ Methods
 
 
 #### Arguments
-* $config_id **mixed**
+* $config_id **integer** - &lt;p&gt;Config ID to be retrieved&lt;/p&gt;
 
 
 
 ### set
 
-    mixed SYSTEM\CONFIG\config::set($config_id, $value)
+    NULL SYSTEM\CONFIG\config::set(integer $config_id, mixed $value)
 
-
+Set Config Setting
 
 
 
@@ -63,16 +63,16 @@ Methods
 
 
 #### Arguments
-* $config_id **mixed**
-* $value **mixed**
+* $config_id **integer** - &lt;p&gt;Config ID to be written&lt;/p&gt;
+* $value **mixed** - &lt;p&gt;Config Value to be written&lt;/p&gt;
 
 
 
 ### setArray
 
-    mixed SYSTEM\CONFIG\config::setArray($id_value_array)
+    NULL SYSTEM\CONFIG\config::setArray(array $id_value_array)
 
-
+Set Array of Config Settings
 
 
 
@@ -81,6 +81,6 @@ Methods
 
 
 #### Arguments
-* $id_value_array **mixed**
+* $id_value_array **array** - &lt;p&gt;Array containing Config IDs as Key and Value as Value to that Key. array( array(ID, VALUE), array(ID, VALUE))&lt;/p&gt;
 
 

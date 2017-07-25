@@ -1,7 +1,7 @@
 LIB\lib_php
 ===============
 
-
+php lib Class provided by System to provide php libs.
 
 
 
@@ -23,9 +23,9 @@ Methods
 
 ### php_autoload
 
-    mixed LIB\lib_php::php_autoload()
+    null LIB\lib_php::php_autoload()
 
-
+include the php files to be used
 
 
 
@@ -37,9 +37,9 @@ Methods
 
 ### php
 
-    mixed LIB\lib::php()
+    boolean LIB\lib::php()
 
-
+Call php lib include
 
 
 
@@ -52,9 +52,9 @@ Methods
 
 ### css
 
-    mixed LIB\lib::css()
+    string LIB\lib::css()
 
-
+Call css lib include
 
 
 
@@ -67,9 +67,9 @@ Methods
 
 ### js
 
-    mixed LIB\lib::js()
+    string LIB\lib::js()
 
-
+Call js lib include
 
 
 
@@ -82,9 +82,9 @@ Methods
 
 ### version
 
-    mixed LIB\lib::version()
+    string LIB\lib::version()
 
-
+Default Version for every lib if not overritten by derived class
 
 
 

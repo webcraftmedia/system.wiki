@@ -1,7 +1,7 @@
 SYSTEM\HEADER
 ===============
 
-
+HEADER Class provided by System Send HTML Headers
 
 
 
@@ -21,9 +21,10 @@ Methods
 
 ### checkHeader
 
-    mixed SYSTEM\HEADER::checkHeader()
+    boolean SYSTEM\HEADER::checkHeader()
 
-
+Check if Header was already sent
+Writes Warning into Database on failure if Database logging is enabled.
 
 
 
@@ -33,11 +34,28 @@ Methods
 
 
 
+### available
+
+    boolean SYSTEM\HEADER::available(string $datatype)
+
+Check if a given Datatype has a handler within this class.
+
+Not Case sensitive.
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* $datatype **string** - &lt;p&gt;Datatype to be checked eg. &#039;jpg&#039;&lt;/p&gt;
+
+
+
 ### JSON
 
-    mixed SYSTEM\HEADER::JSON()
+    null SYSTEM\HEADER::JSON()
 
-
+Send JSON Headers, if Header was not sent yet
 
 
 
@@ -49,9 +67,9 @@ Methods
 
 ### PNG
 
-    mixed SYSTEM\HEADER::PNG()
+    null SYSTEM\HEADER::PNG()
 
-
+Send PNG Headers, if Header was not sent yet
 
 
 
@@ -63,9 +81,9 @@ Methods
 
 ### JPG
 
-    mixed SYSTEM\HEADER::JPG()
+    null SYSTEM\HEADER::JPG()
 
-
+Send JPG Headers, if Header was not sent yet
 
 
 
@@ -77,9 +95,9 @@ Methods
 
 ### JPEG
 
-    mixed SYSTEM\HEADER::JPEG()
+    null SYSTEM\HEADER::JPEG()
 
-
+Send JPEG Headers, if Header was not sent yet
 
 
 
@@ -91,9 +109,9 @@ Methods
 
 ### GIF
 
-    mixed SYSTEM\HEADER::GIF()
+    null SYSTEM\HEADER::GIF()
 
-
+Send GIF Headers, if Header was not sent yet
 
 
 
@@ -105,9 +123,9 @@ Methods
 
 ### JS
 
-    mixed SYSTEM\HEADER::JS()
+    null SYSTEM\HEADER::JS()
 
-
+Send JS Headers, if Header was not sent yet
 
 
 
@@ -119,9 +137,9 @@ Methods
 
 ### CSS
 
-    mixed SYSTEM\HEADER::CSS()
+    null SYSTEM\HEADER::CSS()
 
-
+Send CSS Headers, if Header was not sent yet
 
 
 
@@ -133,9 +151,9 @@ Methods
 
 ### LESS
 
-    mixed SYSTEM\HEADER::LESS()
+    null SYSTEM\HEADER::LESS()
 
-
+Send LESS Headers, if Header was not sent yet
 
 
 
@@ -147,26 +165,9 @@ Methods
 
 ### FILE
 
-    mixed SYSTEM\HEADER::FILE($filename)
+    null SYSTEM\HEADER::FILE(string $filename)
 
-
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $filename **mixed**
-
-
-
-### available
-
-    mixed SYSTEM\HEADER::available($datatype)
-
-
+Send FILE(download) Headers, if Header was not sent yet
 
 
 
@@ -175,6 +176,6 @@ Methods
 
 
 #### Arguments
-* $datatype **mixed**
+* $filename **string** - &lt;p&gt;Filename which should be transmitted with the Filetransfere&lt;/p&gt;
 
 

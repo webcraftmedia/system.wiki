@@ -1,7 +1,7 @@
 SYSTEM\SAI\todo_stats_data
 ===============
 
-
+todo_stats_data Class provided by System as a container for todo stats
 
 
 
@@ -21,7 +21,7 @@ Properties
 
     public mixed $name = ''
 
-
+string Variable to store the Name of the ToDo Stats
 
 
 
@@ -32,7 +32,7 @@ Properties
 
     public mixed $open
 
-
+string Variable to store the Open Todos Value of the ToDo Stats
 
 
 
@@ -43,7 +43,7 @@ Properties
 
     public mixed $closed
 
-
+string Variable to store the Closed Todos Value of the ToDo Stats
 
 
 
@@ -54,7 +54,7 @@ Properties
 
     public mixed $all = 1
 
-
+string Variable to store all Todos Value of the ToDo Stats
 
 
 
@@ -65,7 +65,7 @@ Properties
 
     public mixed $perc
 
-
+string Variable to store the Percatnage of Open to Closed of the ToDo Stats
 
 
 
@@ -78,9 +78,9 @@ Methods
 
 ### __construct
 
-    mixed SYSTEM\SAI\todo_stats_data::__construct($name, $closed, $all)
+    mixed SYSTEM\SAI\todo_stats_data::__construct(string $name, integer $closed, integer $all)
 
-
+Create the Datastorage with Data
 
 
 
@@ -88,8 +88,8 @@ Methods
 
 
 #### Arguments
-* $name **mixed**
-* $closed **mixed**
-* $all **mixed**
+* $name **string** - &lt;p&gt;Name of the ToDo Stats&lt;/p&gt;
+* $closed **integer** - &lt;p&gt;Closed Todos Value of the ToDo Stats&lt;/p&gt;
+* $all **integer** - &lt;p&gt;All Todos Value of the ToDo Stats&lt;/p&gt;
 
 

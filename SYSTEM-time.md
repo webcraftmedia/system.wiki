@@ -1,7 +1,7 @@
 SYSTEM\time
 ===============
 
-
+Time Class provided by System for Runtime Clock and time sting operations
 
 
 
@@ -21,7 +21,7 @@ Properties
 
     private mixed $start_time
 
-
+int System time - runtime clock
 
 
 
@@ -35,9 +35,9 @@ Methods
 
 ### start
 
-    mixed SYSTEM\time::start()
+    null SYSTEM\time::start()
 
-
+Start the Runtime Clock
 
 
 
@@ -49,9 +49,9 @@ Methods
 
 ### getStartTime
 
-    mixed SYSTEM\time::getStartTime()
+    integer SYSTEM\time::getStartTime()
 
-
+Retrieve the Runtime Timestamp
 
 
 
@@ -63,17 +63,36 @@ Methods
 
 ### time_ago_string
 
-    mixed SYSTEM\time::time_ago_string($time)
+    string SYSTEM\time::time_ago_string(integer $time)
 
+Calaculate the time which has passed for given timestamp.
 
-
-
+Scaling from seconds to years. Required strings from tag
+'time' to be included.
 
 * Visibility: **public**
 * This method is **static**.
 
 
 #### Arguments
-* $time **mixed**
+* $time **integer** - &lt;p&gt;Unixtimestamp to be converted&lt;/p&gt;
+
+
+
+### time_in_string
+
+    string SYSTEM\time::time_in_string(integer $time)
+
+Calaculate the time which has to pass till the given timestamp.
+
+Scaling from seconds to years. Required strings from tag
+'time' to be included.
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* $time **integer** - &lt;p&gt;Unixtimestamp to be converted&lt;/p&gt;
 
 

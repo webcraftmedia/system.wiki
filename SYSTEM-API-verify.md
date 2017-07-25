@@ -1,7 +1,7 @@
 SYSTEM\API\verify
 ===============
 
-
+API default verify Class for Parameter validation
 
 
 
@@ -21,9 +21,9 @@ Methods
 
 ### ALL
 
-    mixed SYSTEM\API\verify::ALL($param)
+    boolean SYSTEM\API\verify::ALL(mixed $param)
 
-
+Verify All - everything is allowed
 
 
 
@@ -32,15 +32,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### UINT
 
-    mixed SYSTEM\API\verify::UINT($param)
+    boolean SYSTEM\API\verify::UINT(mixed $param)
 
-
+Verify UINT - Positive Integer excluding 0
 
 
 
@@ -49,15 +49,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### UINT0
 
-    mixed SYSTEM\API\verify::UINT0($param)
+    boolean SYSTEM\API\verify::UINT0(mixed $param)
 
-
+Verify UINT0 - Positive Integer including 0
 
 
 
@@ -66,15 +66,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### INT
 
-    mixed SYSTEM\API\verify::INT($param)
+    boolean SYSTEM\API\verify::INT(mixed $param)
 
-
+Verify INT - all integers
 
 
 
@@ -83,15 +83,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### TIMEUNIX
 
-    mixed SYSTEM\API\verify::TIMEUNIX($param)
+    boolean SYSTEM\API\verify::TIMEUNIX(mixed $param)
 
-
+Verify TIMEUNIX - unixtimestamp number
 
 
 
@@ -100,15 +100,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### DATE
 
-    mixed SYSTEM\API\verify::DATE($param)
+    boolean SYSTEM\API\verify::DATE(mixed $param)
 
-
+Verify DATE - string parseable as date
 
 
 
@@ -117,15 +117,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### STRING
 
-    mixed SYSTEM\API\verify::STRING($param)
+    boolean SYSTEM\API\verify::STRING(mixed $param)
 
-
+Verify STRING - allow every string - thats all
 
 
 
@@ -134,15 +134,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### BOOL
 
-    mixed SYSTEM\API\verify::BOOL($param)
+    boolean SYSTEM\API\verify::BOOL(mixed $param)
 
-
+Verify BOOL - allow booleans
 
 
 
@@ -151,15 +151,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### FLOAT
 
-    mixed SYSTEM\API\verify::FLOAT($param)
+    boolean SYSTEM\API\verify::FLOAT(mixed $param)
 
-
+Verify FLOAT - every float value
 
 
 
@@ -168,15 +168,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### JSON
 
-    mixed SYSTEM\API\verify::JSON($param)
+    boolean SYSTEM\API\verify::JSON(mixed $param)
 
-
+Verify JSON - JSON format check
 
 
 
@@ -185,15 +185,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### ARY
 
-    mixed SYSTEM\API\verify::ARY($param)
+    boolean SYSTEM\API\verify::ARY(mixed $param)
 
-
+Verify ARY - array check
 
 
 
@@ -202,15 +202,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### LANG
 
-    mixed SYSTEM\API\verify::LANG($param)
+    boolean SYSTEM\API\verify::LANG(mixed $param)
 
-
+Verify LANG - verify supported languages
 
 
 
@@ -219,15 +219,15 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
 
 ### RESULT
 
-    mixed SYSTEM\API\verify::RESULT($param)
+    boolean SYSTEM\API\verify::RESULT(mixed $param)
 
-
+Verify RESULT - verify possible resulttypes
 
 
 
@@ -236,6 +236,23 @@ Methods
 
 
 #### Arguments
-* $param **mixed**
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
+
+
+
+### EMAIL
+
+    boolean SYSTEM\API\verify::EMAIL(mixed $param)
+
+Verify EMAIL - verify email
+
+
+
+* Visibility: **public**
+* This method is **static**.
+
+
+#### Arguments
+* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 

@@ -1,9 +1,9 @@
 SYSTEM\LOG\ERROR_EXCEPTION
 ===============
 
+Error Exception Log Class provided by System for Errors Exceptions.
 
-
-
+All other error exception Classes are derived from this.
 
 
 * Class name: ERROR_EXCEPTION
@@ -22,7 +22,7 @@ Properties
 
     public mixed $logged = false
 
-
+bool Variable to store if the Exception was logged already
 
 
 
@@ -35,9 +35,9 @@ Methods
 
 ### __construct
 
-    mixed SYSTEM\LOG\SYSTEM_ERROR_EXCEPTION::__construct($message, $code, $severity, $filename, $lineno, $previous)
+    mixed SYSTEM\LOG\SYSTEM_ERROR_EXCEPTION::__construct(string $message, integer $code, integer $severity, string $filename, integer $lineno, \Exception $previous)
 
-
+Construct the Error
 
 
 
@@ -46,11 +46,11 @@ Methods
 
 
 #### Arguments
-* $message **mixed**
-* $code **mixed**
-* $severity **mixed**
-* $filename **mixed**
-* $lineno **mixed**
-* $previous **mixed**
+* $message **string** - &lt;p&gt;Error Message&lt;/p&gt;
+* $code **integer** - &lt;p&gt;Error Code&lt;/p&gt;
+* $severity **integer** - &lt;p&gt;Severity of the Error&lt;/p&gt;
+* $filename **string** - &lt;p&gt;Filename where the Error occurred&lt;/p&gt;
+* $lineno **integer** - &lt;p&gt;Line number where the Error occurred&lt;/p&gt;
+* $previous **Exception** - &lt;p&gt;Previous Error leading to this one.&lt;/p&gt;
 
 

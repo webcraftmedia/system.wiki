@@ -1,7 +1,7 @@
 SYSTEM\DB\ResultMysqliPrepare
 ===============
 
-
+Result Class provided by System to hold Database Query Result Ressources of MYSQL prepare Querys.
 
 
 
@@ -22,7 +22,7 @@ Properties
 
     private mixed $res = NULL
 
-
+ressource Variable to store Database Result-ressource
 
 
 
@@ -33,7 +33,7 @@ Properties
 
     private mixed $meta = NULL
 
-
+ressource Variable to store Metadata of Colums
 
 
 
@@ -44,7 +44,7 @@ Properties
 
     private mixed $binds = array()
 
-
+ressource Variable to store Binding Variables
 
 
 
@@ -55,7 +55,7 @@ Properties
 
     private mixed $connection = NULL
 
-
+ressource Variable to store Database Connection
 
 
 
@@ -68,9 +68,9 @@ Methods
 
 ### __construct
 
-    mixed SYSTEM\DB\ResultMysqliPrepare::__construct($res, $connection)
+    mixed SYSTEM\DB\ResultMysqliPrepare::__construct(\SYSTEM\DB\ressource $res, \SYSTEM\DB\ressource $connection)
 
-
+Construct the Resultset with a database ressource
 
 
 
@@ -78,8 +78,8 @@ Methods
 
 
 #### Arguments
-* $res **mixed**
-* $connection **mixed**
+* $res **SYSTEM\DB\ressource** - &lt;p&gt;Ressource of the Database Result-Set&lt;/p&gt;
+* $connection **SYSTEM\DB\ressource** - &lt;p&gt;Connection on which the Result-Set was returned&lt;/p&gt;
 
 
 
@@ -87,7 +87,7 @@ Methods
 
     mixed SYSTEM\DB\ResultMysqliPrepare::__destruct()
 
-
+Close Resultset upon destruction
 
 
 
@@ -98,9 +98,9 @@ Methods
 
 ### close
 
-    mixed SYSTEM\DB\Result::close()
+    null SYSTEM\DB\Result::close()
 
-
+Closes the Resultset
 
 
 
@@ -113,9 +113,9 @@ Methods
 
 ### count
 
-    mixed SYSTEM\DB\Result::count()
+    integer SYSTEM\DB\Result::count()
 
-
+Counts the Lines in the Resultset
 
 
 
@@ -128,9 +128,9 @@ Methods
 
 ### affectedRows
 
-    mixed SYSTEM\DB\Result::affectedRows()
+    integer SYSTEM\DB\Result::affectedRows()
 
-
+Counts the affected lines in the Resultset
 
 
 
@@ -143,9 +143,9 @@ Methods
 
 ### next
 
-    mixed SYSTEM\DB\Result::next($object)
+    array SYSTEM\DB\Result::next(boolean $object)
 
-
+Returns the next line in the Resultset
 
 
 
@@ -155,15 +155,15 @@ Methods
 
 
 #### Arguments
-* $object **mixed**
+* $object **boolean** - &lt;p&gt;Determines if the result will be an object or array&lt;/p&gt;
 
 
 
 ### seek
 
-    mixed SYSTEM\DB\Result::seek($row_number)
+    boolean SYSTEM\DB\Result::seek(integer $row_number)
 
-
+Seeks an amount of lines within the Resultset
 
 
 
@@ -173,6 +173,6 @@ Methods
 
 
 #### Arguments
-* $row_number **mixed**
+* $row_number **integer** - &lt;p&gt;Lines to seek over&lt;/p&gt;
 
 

@@ -1,7 +1,7 @@
 LIB\lib_controll
 ===============
 
-
+lib_controll Class provided by System to register libs.
 
 
 
@@ -21,7 +21,7 @@ Properties
 
     private mixed $libs = array()
 
-
+array Variable to store all registred libs
 
 
 
@@ -35,9 +35,9 @@ Methods
 
 ### check_lib
 
-    mixed LIB\lib_controll::check_lib($lib)
+    boolean LIB\lib_controll::check_lib(string $lib)
 
-
+Check if given class is a valid lib
 
 
 
@@ -46,15 +46,15 @@ Methods
 
 
 #### Arguments
-* $lib **mixed**
+* $lib **string** - &lt;p&gt;Lib Class&lt;/p&gt;
 
 
 
 ### register
 
-    mixed LIB\lib_controll::register($classname)
+    null LIB\lib_controll::register(string $classname)
 
-
+Register given class as lib
 
 
 
@@ -63,15 +63,15 @@ Methods
 
 
 #### Arguments
-* $classname **mixed**
+* $classname **string** - &lt;p&gt;Lib Class&lt;/p&gt;
 
 
 
 ### all
 
-    mixed LIB\lib_controll::all()
+    array LIB\lib_controll::all()
 
-
+Get all registered libs available
 
 
 

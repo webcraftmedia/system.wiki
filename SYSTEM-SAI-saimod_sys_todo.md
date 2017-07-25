@@ -1,7 +1,7 @@
 SYSTEM\SAI\saimod_sys_todo
 ===============
 
-
+saimod_sys_todo Class provided by System as saimod to manage the system_todo, system_todo_assign table
 
 
 
@@ -22,7 +22,7 @@ Properties
 
     private mixed $stats = array()
 
-
+array Variable to store all registred todo_stats
 
 
 
@@ -36,9 +36,9 @@ Methods
 
 ### check_stats
 
-    mixed SYSTEM\SAI\saimod_sys_todo::check_stats($stats)
+    boolean SYSTEM\SAI\saimod_sys_todo::check_stats(string $stats)
 
-
+Check if a todo_stats is valid
 
 
 
@@ -47,15 +47,15 @@ Methods
 
 
 #### Arguments
-* $stats **mixed**
+* $stats **string** - &lt;p&gt;Classname of the todo_stats&lt;/p&gt;
 
 
 
 ### register
 
-    mixed SYSTEM\SAI\saimod_sys_todo::register($stats)
+    null SYSTEM\SAI\saimod_sys_todo::register(string $stats)
 
-
+Register a todo_stats
 
 
 
@@ -64,15 +64,15 @@ Methods
 
 
 #### Arguments
-* $stats **mixed**
+* $stats **string** - &lt;p&gt;Classname of the todo_stats&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_assign
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_assign($todo)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_assign(integer $todo)
 
-
+Assign a Todo to the User
 
 
 
@@ -81,15 +81,15 @@ Methods
 
 
 #### Arguments
-* $todo **mixed**
+* $todo **integer** - &lt;p&gt;Id of the Todo&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_deassign
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_deassign($todo)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_deassign(integer $todo)
 
-
+Deassign a Todo from the User
 
 
 
@@ -98,15 +98,15 @@ Methods
 
 
 #### Arguments
-* $todo **mixed**
+* $todo **integer** - &lt;p&gt;Id of the Todo&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_close
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_close($todo)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_close(integer $todo)
 
-
+Close a Todo
 
 
 
@@ -115,15 +115,15 @@ Methods
 
 
 #### Arguments
-* $todo **mixed**
+* $todo **integer** - &lt;p&gt;Id of the Todo&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_open
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_open($todo)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_open(integer $todo)
 
-
+Open a Todo
 
 
 
@@ -132,15 +132,15 @@ Methods
 
 
 #### Arguments
-* $todo **mixed**
+* $todo **integer** - &lt;p&gt;Id of the Todo&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_add
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_add($todo)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_add(string $todo)
 
-
+Add a new Todo
 
 
 
@@ -149,15 +149,15 @@ Methods
 
 
 #### Arguments
-* $todo **mixed**
+* $todo **string** - &lt;p&gt;text of the Todo&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_priority_up
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_priority_up($todo)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_priority_up(integer $todo)
 
-
+Increase the Priority of a Todo
 
 
 
@@ -166,15 +166,15 @@ Methods
 
 
 #### Arguments
-* $todo **mixed**
+* $todo **integer** - &lt;p&gt;Id of the Todo&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_priority_down
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_priority_down($todo)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_priority_down(integer $todo)
 
-
+Decrease the Priority of a Todo
 
 
 
@@ -183,15 +183,15 @@ Methods
 
 
 #### Arguments
-* $todo **mixed**
+* $todo **integer** - &lt;p&gt;Id of the Todo&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo()
+    string SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo()
 
-
+Generate the HTML for the Saimods startpage
 
 
 
@@ -203,9 +203,9 @@ Methods
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_new
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_new()
+    string SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_new()
 
-
+Generate the HTML for the form to add a new Todo
 
 
 
@@ -217,9 +217,9 @@ Methods
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_todolist
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_todolist($filter, $search, $page)
+    string SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_todolist(string $filter, string $search, integer $page)
 
-
+Generate the HTML for the list of open Todos
 
 
 
@@ -228,17 +228,17 @@ Methods
 
 
 #### Arguments
-* $filter **mixed**
-* $search **mixed**
-* $page **mixed**
+* $filter **string** - &lt;p&gt;Category Filter&lt;/p&gt;
+* $search **string** - &lt;p&gt;Search Parameter&lt;/p&gt;
+* $page **integer** - &lt;p&gt;Page Number (returns only 100)&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_dotolist
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_dotolist($filter, $search, $page)
+    string SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_dotolist(string $filter, string $search, integer $page)
 
-
+Generate the HTML for the list of closed Todos
 
 
 
@@ -247,17 +247,17 @@ Methods
 
 
 #### Arguments
-* $filter **mixed**
-* $search **mixed**
-* $page **mixed**
+* $filter **string** - &lt;p&gt;Category Filter&lt;/p&gt;
+* $search **string** - &lt;p&gt;Search Parameter&lt;/p&gt;
+* $page **integer** - &lt;p&gt;Page Number (returns only 100)&lt;/p&gt;
 
 
 
 ### generate_list
 
-    mixed SYSTEM\SAI\saimod_sys_todo::generate_list($state, $filter, $search, $page)
+    string SYSTEM\SAI\saimod_sys_todo::generate_list(integer $state, string $filter, string $search, integer $page)
 
-
+Internal Function to generate the HTML for the todo list
 
 
 
@@ -266,18 +266,18 @@ Methods
 
 
 #### Arguments
-* $state **mixed**
-* $filter **mixed**
-* $search **mixed**
-* $page **mixed**
+* $state **integer** - &lt;p&gt;Todo State&lt;/p&gt;
+* $filter **string** - &lt;p&gt;Category Filter&lt;/p&gt;
+* $search **string** - &lt;p&gt;Search Parameter&lt;/p&gt;
+* $page **integer** - &lt;p&gt;Page Number (returns only 100)&lt;/p&gt;
 
 
 
 ### statistics
 
-    mixed SYSTEM\SAI\saimod_sys_todo::statistics()
+    array SYSTEM\SAI\saimod_sys_todo::statistics()
 
-
+Generates an array with values from all registered Todo Stats and Summary
 
 
 
@@ -289,9 +289,9 @@ Methods
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_stats
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_stats()
+    string SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_stats()
 
-
+Generate the HTML for the statistics of the ToDos
 
 
 
@@ -303,9 +303,9 @@ Methods
 
 ### state
 
-    mixed SYSTEM\SAI\saimod_sys_todo::state($state)
+    string SYSTEM\SAI\saimod_sys_todo::state(integer $state)
 
-
+Internal Function to generate the text for Todo Status Open & Closed
 
 
 
@@ -314,15 +314,15 @@ Methods
 
 
 #### Arguments
-* $state **mixed**
+* $state **integer** - &lt;p&gt;State of the Todo&lt;/p&gt;
 
 
 
 ### statebtn
 
-    mixed SYSTEM\SAI\saimod_sys_todo::statebtn($state)
+    string SYSTEM\SAI\saimod_sys_todo::statebtn(integer $state)
 
-
+Internal Function to generate the Buttons for Todo Status Open & Closed
 
 
 
@@ -331,15 +331,15 @@ Methods
 
 
 #### Arguments
-* $state **mixed**
+* $state **integer** - &lt;p&gt;State of the Todo&lt;/p&gt;
 
 
 
 ### trclass
 
-    mixed SYSTEM\SAI\saimod_sys_todo::trclass($type, $class, $assignee, $userid)
+    string SYSTEM\SAI\saimod_sys_todo::trclass(integer $type, string $class, integer $assignee, integer $userid)
 
-
+Internal Function to generate the Trclass(color) for the Todo
 
 
 
@@ -348,18 +348,18 @@ Methods
 
 
 #### Arguments
-* $type **mixed**
-* $class **mixed**
-* $assignee **mixed**
-* $userid **mixed**
+* $type **integer** - &lt;p&gt;Type of the Todo&lt;/p&gt;
+* $class **string** - &lt;p&gt;Class of the Todo&lt;/p&gt;
+* $assignee **integer** - &lt;p&gt;Userid of the assigned for this Todo&lt;/p&gt;
+* $userid **integer** - &lt;p&gt;Userid of the Current logged in User&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_close_all
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_close_all()
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_close_all()
 
-
+Close all Generated ToDos
 
 
 
@@ -371,9 +371,9 @@ Methods
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_edit
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_edit($todo, $message)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_edit(integer $todo, string $message)
 
-
+Edit the message of a Todo
 
 
 
@@ -382,16 +382,16 @@ Methods
 
 
 #### Arguments
-* $todo **mixed**
-* $message **mixed**
+* $todo **integer** - &lt;p&gt;Id of the Todo&lt;/p&gt;
+* $message **string** - &lt;p&gt;Message for the Todo&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_stats_name_closed
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_stats_name_closed($filter)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_stats_name_closed(string $filter)
 
-
+Calculate the Stats of closed ToDos
 
 
 
@@ -400,15 +400,15 @@ Methods
 
 
 #### Arguments
-* $filter **mixed**
+* $filter **string** - &lt;p&gt;Filter for the Calculation&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_stats_name_assigned
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_stats_name_assigned($filter)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_stats_name_assigned(string $filter)
 
-
+Calculate the Stats of assigned ToDos
 
 
 
@@ -417,15 +417,15 @@ Methods
 
 
 #### Arguments
-* $filter **mixed**
+* $filter **string** - &lt;p&gt;Filter for the Calculation&lt;/p&gt;
 
 
 
 ### sai_mod__SYSTEM_SAI_saimod_sys_todo_action_todo
 
-    mixed SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_todo($todo)
+    string SYSTEM\SAI\saimod_sys_todo::sai_mod__SYSTEM_SAI_saimod_sys_todo_action_todo(integer $todo)
 
-
+Returns the HTML for a ToDo
 
 
 
@@ -434,15 +434,16 @@ Methods
 
 
 #### Arguments
-* $todo **mixed**
+* $todo **integer** - &lt;p&gt;Id of the Todo&lt;/p&gt;
 
 
 
 ### html_li_menu
 
-    mixed SYSTEM\SAI\SaiModule::html_li_menu()
+    string SYSTEM\SAI\SaiModule::html_li_menu()
 
-
+Generate the <li> menu for the Saimod
+Override this
 
 
 
@@ -455,11 +456,11 @@ Methods
 
 ### right_public
 
-    mixed SYSTEM\SAI\SaiModule::right_public()
+    boolean SYSTEM\SAI\SaiModule::right_public()
 
+Check public state for the Saimod.
 
-
-
+Override this
 
 * Visibility: **public**
 * This method is **static**.
@@ -470,11 +471,11 @@ Methods
 
 ### right_right
 
-    mixed SYSTEM\SAI\SaiModule::right_right()
+    boolean SYSTEM\SAI\SaiModule::right_right()
 
+Check rights for the Saimod.
 
-
-
+Override this
 
 * Visibility: **public**
 * This method is **static**.
@@ -485,9 +486,9 @@ Methods
 
 ### js
 
-    mixed SYSTEM\SAI\saimod_sys_todo::js()
+    array SYSTEM\SAI\saimod_sys_todo::js()
 
-
+Get all js System Paths required for this Saimod
 
 
 
@@ -499,9 +500,9 @@ Methods
 
 ### report
 
-    mixed SYSTEM\SAI\saimod_sys_todo::report($message, $data)
+    \SYSTEM\SAI\JSON SYSTEM\SAI\saimod_sys_todo::report(string $message, \SYSTEM\SAI\array/JSON $data)
 
-
+Save a Report to the ToDo Database
 
 
 
@@ -510,16 +511,17 @@ Methods
 
 
 #### Arguments
-* $message **mixed**
-* $data **mixed**
+* $message **string** - &lt;p&gt;Message of the Report&lt;/p&gt;
+* $data **SYSTEM\SAI\array/JSON** - &lt;p&gt;Data for the Report&lt;/p&gt;
 
 
 
 ### exception
 
-    mixed SYSTEM\SAI\saimod_sys_todo::exception(\Exception $E, $thrown, $type)
+    boolean SYSTEM\SAI\saimod_sys_todo::exception(\Exception $E, boolean $thrown, integer $type)
 
-
+Save a Exception as ToDo in the Database
+This is used as Errorhandler in some form.
 
 
 
@@ -528,32 +530,47 @@ Methods
 
 
 #### Arguments
-* $E **Exception**
-* $thrown **mixed**
-* $type **mixed**
+* $E **Exception** - &lt;p&gt;Exception to be saved&lt;/p&gt;
+* $thrown **boolean** - &lt;p&gt;Was the Exception thrown?&lt;/p&gt;
+* $type **integer** - &lt;p&gt;Type of the Todo(Exception)&lt;/p&gt;
 
 
 
 ### get_apigroup
 
-    mixed SYSTEM\API\api_default::get_apigroup()
+    integer SYSTEM\API\api_default_interface::get_apigroup()
 
-
+API Group function - implement this function and return the Groupnumber
 
 
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [SYSTEM\API\api_default](SYSTEM-API-api_default)
+* This method is defined by [SYSTEM\API\api_default_interface](SYSTEM-API-api_default_interface)
+
+
+
+
+### get_default_state
+
+    string SYSTEM\API\api_default_interface::get_default_state()
+
+API Default State function - implement this function and return the String of the default-state
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_default_interface](SYSTEM-API-api_default_interface)
 
 
 
 
 ### get_class
 
-    mixed SYSTEM\API\api_default::get_class($params)
+    string SYSTEM\API\api_default::get_class()
 
-
+API Class function - implement this function and return the Classname
 
 
 
@@ -561,53 +578,50 @@ Methods
 * This method is **static**.
 * This method is defined by [SYSTEM\API\api_default](SYSTEM-API-api_default)
 
-
-#### Arguments
-* $params **mixed**
 
 
 
 ### get_params
 
-    mixed SYSTEM\API\api_default::get_params($params)
+    array SYSTEM\SAI\SaiModule::get_params(array $params)
 
-
+Fixes Classnames for sai postfield
 
 
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [SYSTEM\API\api_default](SYSTEM-API-api_default)
+* This method is defined by [SYSTEM\SAI\SaiModule](SYSTEM-SAI-SaiModule)
 
 
 #### Arguments
-* $params **mixed**
+* $params **array** - &lt;p&gt;Params to be corrected&lt;/p&gt;
 
 
 
 ### default_page
 
-    mixed SYSTEM\API\api_default::default_page($_escaped_fragment_)
+    string SYSTEM\API\api_default_interface::default_page(string $_escaped_fragment_)
 
-
+API Default Page function - implement this function and return the Default Page
 
 
 
 * Visibility: **public**
 * This method is **static**.
-* This method is defined by [SYSTEM\API\api_default](SYSTEM-API-api_default)
+* This method is defined by [SYSTEM\API\api_default_interface](SYSTEM-API-api_default_interface)
 
 
 #### Arguments
-* $_escaped_fragment_ **mixed**
+* $_escaped_fragment_ **string** - &lt;p&gt;Fragment from Hashbang Crawling&lt;/p&gt;
 
 
 
 ### static__escaped_fragment_
 
-    mixed SYSTEM\API\api_default::static__escaped_fragment_($_escaped_fragment_)
+    string SYSTEM\API\api_default::static__escaped_fragment_(string $_escaped_fragment_)
 
-
+Static Call handler for Hashbang-Crawling Requests
 
 
 
@@ -617,30 +631,15 @@ Methods
 
 
 #### Arguments
-* $_escaped_fragment_ **mixed**
-
-
-
-### get_default_state
-
-    mixed SYSTEM\API\api_default::get_default_state()
-
-
-
-
-
-* Visibility: **public**
-* This method is **static**.
-* This method is defined by [SYSTEM\API\api_default](SYSTEM-API-api_default)
-
+* $_escaped_fragment_ **string** - &lt;p&gt;Hashbang-Encoded State&lt;/p&gt;
 
 
 
 ### call_cron
 
-    mixed SYSTEM\API\api_system::call_cron()
+    \SYSTEM\API\JSON SYSTEM\API\api_system::call_cron()
 
-
+System run Cron Call
 
 
 
@@ -653,9 +652,9 @@ Methods
 
 ### call_text
 
-    mixed SYSTEM\API\api_system::call_text($request, $lang)
+    \SYSTEM\API\JSON SYSTEM\API\api_system::call_text(mixed $request, \SYSTEM\API\lang $lang)
 
-
+System Text Request Call
 
 
 
@@ -665,16 +664,16 @@ Methods
 
 
 #### Arguments
-* $request **mixed**
-* $lang **mixed**
+* $request **mixed** - &lt;p&gt;Request String for Text API&lt;/p&gt;
+* $lang **SYSTEM\API\lang** - &lt;p&gt;Request Language for given text&lt;/p&gt;
 
 
 
 ### call_files
 
-    mixed SYSTEM\API\api_system::call_files($cat, $id)
+    mixed SYSTEM\API\api_system::call_files(string $cat, string $id)
 
-
+System File Request Call
 
 
 
@@ -684,16 +683,16 @@ Methods
 
 
 #### Arguments
-* $cat **mixed**
-* $id **mixed**
+* $cat **string** - &lt;p&gt;File category&lt;/p&gt;
+* $id **string** - &lt;p&gt;File name&lt;/p&gt;
 
 
 
 ### call_pages
 
-    mixed SYSTEM\API\api_system::call_pages($group, $state)
+    mixed SYSTEM\API\api_system::call_pages(integer $group, string $state)
 
-
+System State-Pages Request Call
 
 
 
@@ -703,16 +702,16 @@ Methods
 
 
 #### Arguments
-* $group **mixed**
-* $state **mixed**
+* $group **integer** - &lt;p&gt;Page Group for Statesystem&lt;/p&gt;
+* $state **string** - &lt;p&gt;Full name of the State.&lt;/p&gt;
 
 
 
 ### static__lang
 
-    mixed SYSTEM\API\api_system::static__lang($lang)
+    null SYSTEM\API\api_system::static__lang(\SYSTEM\API\lang $lang)
 
-
+Static Call to change Language for the current Session/User
 
 
 
@@ -722,15 +721,15 @@ Methods
 
 
 #### Arguments
-* $lang **mixed**
+* $lang **SYSTEM\API\lang** - &lt;p&gt;Language requested&lt;/p&gt;
 
 
 
 ### static__result
 
-    mixed SYSTEM\API\api_system::static__result($result)
+    null SYSTEM\API\api_system::static__result(\SYSTEM\API\result $result)
 
-
+Static Call to change Result-Type for the current Session/User
 
 
 
@@ -740,15 +739,15 @@ Methods
 
 
 #### Arguments
-* $result **mixed**
+* $result **SYSTEM\API\result** - &lt;p&gt;Resulttype&lt;/p&gt;
 
 
 
 ### static__
 
-    mixed SYSTEM\API\api_system::static__($_)
+    null SYSTEM\API\api_system::static__(mixed $_)
 
-
+Static Time-Parameter _ Call to avoid caching and API Errors for JS requests
 
 
 
@@ -758,15 +757,15 @@ Methods
 
 
 #### Arguments
-* $_ **mixed**
+* $_ **mixed** - &lt;p&gt;Anticaching Parameter of some Browsers&lt;/p&gt;
 
 
 
 ### call_bug
 
-    mixed SYSTEM\API\api_system::call_bug($message, $data)
+    null SYSTEM\API\api_system::call_bug(string $message, \SYSTEM\API\JSON $data)
 
-
+API Bug Call to report Bugs
 
 
 
@@ -776,16 +775,16 @@ Methods
 
 
 #### Arguments
-* $message **mixed**
-* $data **mixed**
+* $message **string** - &lt;p&gt;Bugreport Message&lt;/p&gt;
+* $data **SYSTEM\API\JSON** - &lt;p&gt;Bugreport Data&lt;/p&gt;
 
 
 
 ### call_cache
 
-    mixed SYSTEM\API\api_system::call_cache($id, $ident)
+    mixed SYSTEM\API\api_system::call_cache(integer $id, \SYSTEM\API\sha1 $ident)
 
-
+API Cache Call to request cached Data (usually js and css)
 
 
 
@@ -795,16 +794,16 @@ Methods
 
 
 #### Arguments
-* $id **mixed**
-* $ident **mixed**
+* $id **integer** - &lt;p&gt;Cache id to be queried&lt;/p&gt;
+* $ident **SYSTEM\API\sha1** - &lt;p&gt;Cache ident to be queried&lt;/p&gt;
 
 
 
 ### call_account_action_login
 
-    mixed SYSTEM\API\api_login::call_account_action_login($username, $password_sha, $password_md5)
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_login(string $username, \SYSTEM\API\sha1 $password_sha1, \SYSTEM\API\lang $locale)
 
-
+System Account Login
 
 
 
@@ -814,17 +813,17 @@ Methods
 
 
 #### Arguments
-* $username **mixed**
-* $password_sha **mixed**
-* $password_md5 **mixed**
+* $username **string** - &lt;p&gt;Username&lt;/p&gt;
+* $password_sha1 **SYSTEM\API\sha1** - &lt;p&gt;User Password SHA1 String&lt;/p&gt;
+* $locale **SYSTEM\API\lang** - &lt;p&gt;Locale which the User wants to login with&lt;/p&gt;
 
 
 
 ### call_account_action_logout
 
-    mixed SYSTEM\API\api_login::call_account_action_logout()
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_logout()
 
-
+System Account Logout
 
 
 
@@ -837,9 +836,9 @@ Methods
 
 ### call_account_action_isloggedin
 
-    mixed SYSTEM\API\api_login::call_account_action_isloggedin()
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_isloggedin()
 
-
+System Account isloggedin check
 
 
 
@@ -852,9 +851,9 @@ Methods
 
 ### call_account_action_check
 
-    mixed SYSTEM\API\api_login::call_account_action_check($rightid)
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_check(integer $rightid)
 
-
+System Account Right Check
 
 
 
@@ -864,15 +863,15 @@ Methods
 
 
 #### Arguments
-* $rightid **mixed**
+* $rightid **integer** - &lt;p&gt;RightID of the right to be checked&lt;/p&gt;
 
 
 
 ### call_account_action_create
 
-    mixed SYSTEM\API\api_login::call_account_action_create($username, $password_sha, $email, $locale)
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_create(string $username, \SYSTEM\API\sha1 $password_sha1, \SYSTEM\API\email $email, \SYSTEM\API\lang $locale)
 
-
+System Account Create
 
 
 
@@ -882,9 +881,97 @@ Methods
 
 
 #### Arguments
-* $username **mixed**
-* $password_sha **mixed**
-* $email **mixed**
-* $locale **mixed**
+* $username **string** - &lt;p&gt;Username&lt;/p&gt;
+* $password_sha1 **SYSTEM\API\sha1** - &lt;p&gt;User Password SHA1 String&lt;/p&gt;
+* $email **SYSTEM\API\email** - &lt;p&gt;Email of the new User&lt;/p&gt;
+* $locale **SYSTEM\API\lang** - &lt;p&gt;Locale which the User wants to register or null for default language&lt;/p&gt;
+
+
+
+### call_account_action_confirm_email
+
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_confirm_email()
+
+System Account Request Confirm EMail Token
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_login](SYSTEM-API-api_login)
+
+
+
+
+### call_account_action_confirm
+
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_confirm(string $token)
+
+System Account Confirm Tokens
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_login](SYSTEM-API-api_login)
+
+
+#### Arguments
+* $token **string** - &lt;p&gt;Token to do specifics with your Account&lt;/p&gt;
+
+
+
+### call_account_action_reset_password
+
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_reset_password(string $username)
+
+System Account Request Reset Password Token
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_login](SYSTEM-API-api_login)
+
+
+#### Arguments
+* $username **string** - &lt;p&gt;Username&lt;/p&gt;
+
+
+
+### call_account_action_change_password
+
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_change_password(string $old_password_sha1, string $new_password_sha1)
+
+System Account Change Password
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_login](SYSTEM-API-api_login)
+
+
+#### Arguments
+* $old_password_sha1 **string** - &lt;p&gt;Users Old Password SHA1 String&lt;/p&gt;
+* $new_password_sha1 **string** - &lt;p&gt;Users New Password SHA1 String&lt;/p&gt;
+
+
+
+### call_account_action_change_email
+
+    \SYSTEM\API\JSON SYSTEM\API\api_login::call_account_action_change_email(string $new_email)
+
+System Account Request Change EMail Token
+
+
+
+* Visibility: **public**
+* This method is **static**.
+* This method is defined by [SYSTEM\API\api_login](SYSTEM-API-api_login)
+
+
+#### Arguments
+* $new_email **string** - &lt;p&gt;Users new EMail Address&lt;/p&gt;
 
 

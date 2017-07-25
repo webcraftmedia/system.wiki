@@ -1,7 +1,7 @@
 SYSTEM\SAI\sai
 ===============
 
-
+sai Class provided by System to register and manage saimods
 
 
 
@@ -21,7 +21,7 @@ Properties
 
     private mixed $module_start = '\SYSTEM\SAI\saistart_sys_sai'
 
-
+string Classname of the Module which should be loaded at start
 
 
 
@@ -33,7 +33,7 @@ Properties
 
     private mixed $modules = array()
 
-
+array Classnames of all registered Sai user Modules
 
 
 
@@ -45,7 +45,7 @@ Properties
 
     private mixed $modules_sys = array()
 
-
+array Classnames of all registered Sai system Modules
 
 
 
@@ -59,9 +59,9 @@ Methods
 
 ### check_module
 
-    mixed SYSTEM\SAI\sai::check_module($module)
+    boolean SYSTEM\SAI\sai::check_module(string $module)
 
-
+Check if a given SaiModuleClass is valid
 
 
 
@@ -70,15 +70,15 @@ Methods
 
 
 #### Arguments
-* $module **mixed**
+* $module **string** - &lt;p&gt;Classname of the Module to be checked&lt;/p&gt;
 
 
 
 ### register_start
 
-    mixed SYSTEM\SAI\sai::register_start($module)
+    null SYSTEM\SAI\sai::register_start(string $module)
 
-
+Sets the Sai Startmodule
 
 
 
@@ -87,15 +87,15 @@ Methods
 
 
 #### Arguments
-* $module **mixed**
+* $module **string** - &lt;p&gt;Classname of the Module to be Startmodule&lt;/p&gt;
 
 
 
 ### register
 
-    mixed SYSTEM\SAI\sai::register($module)
+    null SYSTEM\SAI\sai::register(string $module)
 
-
+Register a Sai user Module
 
 
 
@@ -104,15 +104,15 @@ Methods
 
 
 #### Arguments
-* $module **mixed**
+* $module **string** - &lt;p&gt;Classname of the Module&lt;/p&gt;
 
 
 
 ### register_sys
 
-    mixed SYSTEM\SAI\sai::register_sys($module)
+    null SYSTEM\SAI\sai::register_sys(string $module)
 
-
+Register a Sai system Module
 
 
 
@@ -121,15 +121,15 @@ Methods
 
 
 #### Arguments
-* $module **mixed**
+* $module **string** - &lt;p&gt;Classname of the Module&lt;/p&gt;
 
 
 
 ### getStartModule
 
-    mixed SYSTEM\SAI\sai::getStartModule()
+    string SYSTEM\SAI\sai::getStartModule()
 
-
+Get the classname of the Startmodule
 
 
 
@@ -141,9 +141,9 @@ Methods
 
 ### getModules
 
-    mixed SYSTEM\SAI\sai::getModules()
+    array SYSTEM\SAI\sai::getModules()
 
-
+Get all classnames of the registered user saimods
 
 
 
@@ -155,9 +155,9 @@ Methods
 
 ### getSysModules
 
-    mixed SYSTEM\SAI\sai::getSysModules()
+    array SYSTEM\SAI\sai::getSysModules()
 
-
+Get all classnames of the registered system saimods
 
 
 
@@ -169,9 +169,9 @@ Methods
 
 ### getAllModules
 
-    mixed SYSTEM\SAI\sai::getAllModules()
+    array SYSTEM\SAI\sai::getAllModules()
 
-
+Get all classnames of all the registered saimods
 
 
 

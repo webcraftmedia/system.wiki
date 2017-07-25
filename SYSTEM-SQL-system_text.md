@@ -1,7 +1,7 @@
 SYSTEM\SQL\system_text
 ===============
 
-
+system_text Class provided by System to describe system_text table
 
 
 

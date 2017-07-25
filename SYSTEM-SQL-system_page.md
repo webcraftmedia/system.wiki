@@ -1,7 +1,7 @@
 SYSTEM\SQL\system_page
 ===============
 
-
+system_page Class provided by System to describe system_page table
 
 
 

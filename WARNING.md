@@ -1,9 +1,9 @@
 WARNING
 ===============
 
+Warning Class provided by System for logging Warnings.
 
-
-
+All other log Classes are derived from this.
 
 
 * Class name: WARNING
@@ -22,7 +22,7 @@ Properties
 
     public mixed $logged = false
 
-
+bool Variable to store if the Exception was logged already
 
 
 
@@ -33,7 +33,7 @@ Properties
 
     public mixed $todo_logged = false
 
-
+bool Variable to store if the Exceptions was logged as Todo
 
 
 
@@ -46,9 +46,9 @@ Methods
 
 ### __construct
 
-    mixed SYSTEM\LOG\SYSTEM_EXCEPTION::__construct($message, $code, $previous)
+    mixed SYSTEM\LOG\SYSTEM_EXCEPTION::__construct(string $message, integer $code, \Exception $previous)
 
-
+Construct the Error
 
 
 
@@ -57,8 +57,8 @@ Methods
 
 
 #### Arguments
-* $message **mixed**
-* $code **mixed**
-* $previous **mixed**
+* $message **string** - &lt;p&gt;Error Message&lt;/p&gt;
+* $code **integer** - &lt;p&gt;Error Code&lt;/p&gt;
+* $previous **Exception** - &lt;p&gt;Previous Error leading to this one.&lt;/p&gt;
 
 

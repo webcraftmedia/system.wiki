@@ -1,7 +1,8 @@
 SYSTEM\locale
 ===============
 
-
+locale Class provided by System to start manage Session Language and check a
+language against the languages configured in the configuration
 
 
 
@@ -31,9 +32,10 @@ Methods
 
 ### set
 
-    mixed SYSTEM\locale::set($lang)
+    boolean SYSTEM\locale::set(string $lang)
 
-
+Set the Session language
+If the User is logged in it can trigger an Database update
 
 
 
@@ -42,15 +44,17 @@ Methods
 
 
 #### Arguments
-* $lang **mixed**
+* $lang **string** - &lt;p&gt;Language&lt;/p&gt;
 
 
 
 ### get
 
-    mixed SYSTEM\locale::get()
+    string SYSTEM\locale::get()
 
-
+Get the Session language
+If no language is saved in the Session it is set to the
+System-Default-Session defined in the config.
 
 
 
@@ -62,9 +66,9 @@ Methods
 
 ### isLang
 
-    mixed SYSTEM\locale::isLang($lang)
+    boolean SYSTEM\locale::isLang(string $lang)
 
-
+Checks Language against languages defined in the config.
 
 
 
@@ -73,6 +77,6 @@ Methods
 
 
 #### Arguments
-* $lang **mixed**
+* $lang **string** - &lt;p&gt;Language to be checked&lt;/p&gt;
 
 

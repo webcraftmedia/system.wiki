@@ -1,7 +1,7 @@
 SYSTEM\DB\ConnectionAbstr
 ===============
 
-
+Abstract Connection Class provided by System as a PDO Controller.
 
 
 
@@ -22,9 +22,9 @@ Methods
 
 ### __construct
 
-    mixed SYSTEM\DB\ConnectionAbstr::__construct(\SYSTEM\DB\DBInfo $dbinfo)
+    mixed SYSTEM\DB\ConnectionAbstr::__construct(\SYSTEM\DB\DBINFO $dbinfo)
 
-
+Connect to the DB upon Construction.
 
 
 
@@ -33,7 +33,7 @@ Methods
 
 
 #### Arguments
-* $dbinfo **[SYSTEM\DB\DBInfo](SYSTEM-DB-DBInfo)**
+* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Information Object&lt;/p&gt;
 
 
 
@@ -41,7 +41,7 @@ Methods
 
     mixed SYSTEM\DB\ConnectionAbstr::__destruct()
 
-
+Destruct the Database Connection upon Destruction.
 
 
 
@@ -53,9 +53,9 @@ Methods
 
 ### close
 
-    mixed SYSTEM\DB\ConnectionAbstr::close()
+    boolean SYSTEM\DB\ConnectionAbstr::close()
 
-
+Close the Database Connection.
 
 
 
@@ -67,9 +67,9 @@ Methods
 
 ### prepare
 
-    mixed SYSTEM\DB\ConnectionAbstr::prepare($stmtName, $stmt, $values)
+    \SYSTEM\DB\Result SYSTEM\DB\ConnectionAbstr::prepare(string $stmtName, string $stmt, array $values, string $types)
 
-
+Query the Connection using Prepare Statement
 
 
 
@@ -78,17 +78,18 @@ Methods
 
 
 #### Arguments
-* $stmtName **mixed**
-* $stmt **mixed**
-* $values **mixed**
+* $stmtName **string** - &lt;p&gt;Name of the Statement - espec for PostgreSQL important&lt;/p&gt;
+* $stmt **string** - &lt;p&gt;SQL string of the Statement&lt;/p&gt;
+* $values **array** - &lt;p&gt;Array of Prepare Values&lt;/p&gt;
+* $types **string** - &lt;p&gt;types sql prepare string&lt;/p&gt;
 
 
 
 ### query
 
-    mixed SYSTEM\DB\ConnectionAbstr::query($query)
+    \SYSTEM\DB\Result SYSTEM\DB\ConnectionAbstr::query(string $query)
 
-
+Query the Connection using normal Query Statement
 
 
 
@@ -97,15 +98,32 @@ Methods
 
 
 #### Arguments
-* $query **mixed**
+* $query **string** - &lt;p&gt;SQL string of the Statement&lt;/p&gt;
 
 
 
-### commit
+### exec
 
-    mixed SYSTEM\DB\ConnectionAbstr::commit()
+    \SYSTEM\DB\Result SYSTEM\DB\ConnectionAbstr::exec(string $query)
+
+Exec Query on Database
 
 
+
+* Visibility: **public**
+* This method is **abstract**.
+
+
+#### Arguments
+* $query **string** - &lt;p&gt;SQL string of the Statement&lt;/p&gt;
+
+
+
+### trans
+
+    boolean SYSTEM\DB\ConnectionAbstr::trans()
+
+Open a Transaction on the Database Connection
 
 
 
@@ -115,11 +133,11 @@ Methods
 
 
 
-### trans
+### commit
 
-    mixed SYSTEM\DB\ConnectionAbstr::trans()
+    boolean SYSTEM\DB\ConnectionAbstr::commit()
 
-
+Commit a Transaction on the Database Connection
 
 
 
@@ -131,9 +149,9 @@ Methods
 
 ### getPrepareValueType
 
-    mixed SYSTEM\DB\ConnectionAbstr::getPrepareValueType($value)
+    string SYSTEM\DB\ConnectionAbstr::getPrepareValueType(string $value)
 
-
+Helperfunction to convert Prepared Values to SQL Type identifiers
 
 
 
@@ -142,6 +160,6 @@ Methods
 
 
 #### Arguments
-* $value **mixed**
+* $value **string** - &lt;p&gt;Value to be examined regarding Type&lt;/p&gt;
 
 

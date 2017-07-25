@@ -1,7 +1,7 @@
 SYSTEM\CRON\cronstatus
 ===============
 
-
+Cronstatus Class provided by System for Cronjob stati.
 
 
 
@@ -63,9 +63,9 @@ Methods
 
 ### text
 
-    mixed SYSTEM\CRON\cronstatus::text($status)
+    string SYSTEM\CRON\cronstatus::text(integer $status)
 
-
+Convert Cron Status to a text value.
 
 
 
@@ -74,6 +74,6 @@ Methods
 
 
 #### Arguments
-* $status **mixed**
+* $status **integer** - &lt;p&gt;Value from this Class&lt;/p&gt;
 
 

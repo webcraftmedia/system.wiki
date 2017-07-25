@@ -1,7 +1,7 @@
 SYSTEM\FILES\files
 ===============
 
-
+Files Class provided by System to register folders and serve files.
 
 
 
@@ -21,7 +21,7 @@ Properties
 
     private mixed $folders = array()
 
-
+array Variable to store all registred file folders
 
 
 
@@ -35,9 +35,9 @@ Methods
 
 ### registerFolder
 
-    mixed SYSTEM\FILES\files::registerFolder($path, $cat)
+    null SYSTEM\FILES\files::registerFolder(string $path, string $cat)
 
-
+Register a filefolder
 
 
 
@@ -46,16 +46,16 @@ Methods
 
 
 #### Arguments
-* $path **mixed**
-* $cat **mixed**
+* $path **string** - &lt;p&gt;Path of the Folder&lt;/p&gt;
+* $cat **string** - &lt;p&gt;Category to register that folder to&lt;/p&gt;
 
 
 
 ### get
 
-    mixed SYSTEM\FILES\files::get($cat, $id, $returnasjson)
+    mixed SYSTEM\FILES\files::get(string $cat, string $id, boolean $returnasjson)
 
-
+Retrieve a File
 
 
 
@@ -64,17 +64,17 @@ Methods
 
 
 #### Arguments
-* $cat **mixed**
-* $id **mixed**
-* $returnasjson **mixed**
+* $cat **string** - &lt;p&gt;Category to query or null&lt;/p&gt;
+* $id **string** - &lt;p&gt;File to query or null&lt;/p&gt;
+* $returnasjson **boolean** - &lt;p&gt;Determines if you recieve Arrays or JSON results&lt;/p&gt;
 
 
 
 ### put
 
-    mixed SYSTEM\FILES\files::put($cat, $id, $contents)
+    boolean SYSTEM\FILES\files::put(string $cat, string $id, \SYSTEM\FILES\ressource $contents)
 
-
+Move a uploaded File into a Directtory
 
 
 
@@ -83,17 +83,17 @@ Methods
 
 
 #### Arguments
-* $cat **mixed**
-* $id **mixed**
-* $contents **mixed**
+* $cat **string** - &lt;p&gt;Category for the File&lt;/p&gt;
+* $id **string** - &lt;p&gt;ID for the File&lt;/p&gt;
+* $contents **SYSTEM\FILES\ressource** - &lt;p&gt;Uploaded File Ressource&lt;/p&gt;
 
 
 
 ### delete
 
-    mixed SYSTEM\FILES\files::delete($cat, $id)
+    boolean SYSTEM\FILES\files::delete(string $cat, string $id)
 
-
+Delete a File
 
 
 
@@ -102,16 +102,16 @@ Methods
 
 
 #### Arguments
-* $cat **mixed**
-* $id **mixed**
+* $cat **string** - &lt;p&gt;Category of the File&lt;/p&gt;
+* $id **string** - &lt;p&gt;ID of the File&lt;/p&gt;
 
 
 
 ### rename
 
-    mixed SYSTEM\FILES\files::rename($cat, $id, $newid)
+    boolean SYSTEM\FILES\files::rename(string $cat, string $id, string $newid)
 
-
+Rename a File
 
 
 
@@ -120,17 +120,17 @@ Methods
 
 
 #### Arguments
-* $cat **mixed**
-* $id **mixed**
-* $newid **mixed**
+* $cat **string** - &lt;p&gt;Category of the File&lt;/p&gt;
+* $id **string** - &lt;p&gt;ID of the File&lt;/p&gt;
+* $newid **string** - &lt;p&gt;ID of the renamed File&lt;/p&gt;
 
 
 
 ### getFolder
 
-    mixed SYSTEM\FILES\files::getFolder($folder)
+    array SYSTEM\FILES\files::getFolder(string $folder)
 
-
+Returns the contents of a Folder
 
 
 
@@ -139,15 +139,15 @@ Methods
 
 
 #### Arguments
-* $folder **mixed**
+* $folder **string** - &lt;p&gt;Path to the Folder&lt;/p&gt;
 
 
 
 ### getURL
 
-    mixed SYSTEM\FILES\files::getURL($cat, $id)
+    string SYSTEM\FILES\files::getURL(string $cat, string $id)
 
-
+Returns a URL for a File
 
 
 
@@ -156,16 +156,17 @@ Methods
 
 
 #### Arguments
-* $cat **mixed**
-* $id **mixed**
+* $cat **string** - &lt;p&gt;Category of the File&lt;/p&gt;
+* $id **string** - &lt;p&gt;ID of the File&lt;/p&gt;
 
 
 
 ### file_get_contents_chunked
 
-    mixed SYSTEM\FILES\files::file_get_contents_chunked($file, $chunk_size, $callback)
+    boolean SYSTEM\FILES\files::file_get_contents_chunked(string $file, integer $chunk_size, \SYSTEM\FILES\function $callback)
 
-
+Returns Chunks of a File
+Callback: function($chunk,&$handle,$iteration)
 
 
 
@@ -174,8 +175,8 @@ Methods
 
 
 #### Arguments
-* $file **mixed**
-* $chunk_size **mixed**
-* $callback **mixed**
+* $file **string** - &lt;p&gt;Path of the File&lt;/p&gt;
+* $chunk_size **integer** - &lt;p&gt;Size of the Chunks&lt;/p&gt;
+* $callback **SYSTEM\FILES\function** - &lt;p&gt;Callback function which is called for every chunk&lt;/p&gt;
 
 

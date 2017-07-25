@@ -1,7 +1,7 @@
 SYSTEM\PSAI
 ===============
 
-
+System SAI Path Class provided by System.
 
 
 
@@ -22,7 +22,7 @@ Properties
 
     private mixed $basepath = NULL
 
-
+array Variable to store the base path object of the path object
 
 
 
@@ -33,7 +33,7 @@ Properties
 
     private mixed $path = NULL
 
-
+array Variable to store the path of the path object
 
 
 
@@ -44,7 +44,7 @@ Properties
 
     private mixed $subpath = NULL
 
-
+array Variable to store the sub path of the path object
 
 
 
@@ -57,9 +57,9 @@ Methods
 
 ### __construct
 
-    mixed SYSTEM\PATH::__construct(\SYSTEM\PATH $basepath, $path, $subpath)
+    mixed SYSTEM\PATH::__construct(\SYSTEM\PATH $basepath, string $path, string $subpath)
 
-
+Construct the path with given basepath, path and subpath
 
 
 
@@ -68,17 +68,17 @@ Methods
 
 
 #### Arguments
-* $basepath **[SYSTEM\PATH](SYSTEM-PATH)**
-* $path **mixed**
-* $subpath **mixed**
+* $basepath **[SYSTEM\PATH](SYSTEM-PATH)** - &lt;p&gt;Basepath&lt;/p&gt;
+* $path **string** - &lt;p&gt;Path&lt;/p&gt;
+* $subpath **string** - &lt;p&gt;Subpath&lt;/p&gt;
 
 
 
 ### SERVERPATH
 
-    mixed SYSTEM\PATH::SERVERPATH()
+    string SYSTEM\PATH::SERVERPATH()
 
-
+Calculate Serverpath of the given pathobject
 
 
 
@@ -90,9 +90,9 @@ Methods
 
 ### WEBPATH
 
-    mixed SYSTEM\PATH::WEBPATH($mask)
+    string SYSTEM\PATH::WEBPATH(boolean $mask)
 
-
+Calculate Webpath of the given pathobject
 
 
 
@@ -101,6 +101,6 @@ Methods
 
 
 #### Arguments
-* $mask **mixed**
+* $mask **boolean** - &lt;p&gt;Mask the path using System cache functionality&lt;/p&gt;
 
 

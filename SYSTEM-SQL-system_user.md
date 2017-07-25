@@ -1,7 +1,7 @@
 SYSTEM\SQL\system_user
 ===============
 
-
+system_user Class provided by System to describe system_user table
 
 
 
@@ -49,15 +49,7 @@ Constants
 
 ### FIELD_PASSWORD_SHA
 
-    const FIELD_PASSWORD_SHA = 'password_sha'
-
-
-
-
-
-### FIELD_PASSWORD_MD5
-
-    const FIELD_PASSWORD_MD5 = 'password_md5'
+    const FIELD_PASSWORD_SHA = 'password_sha1'
 
 
 
@@ -95,9 +87,17 @@ Constants
 
 
 
-### FIELD_ACCOUNT_FLAG
+### FIELD_SESSION_ID
 
-    const FIELD_ACCOUNT_FLAG = 'account_flag'
+    const FIELD_SESSION_ID = 'session_id'
+
+
+
+
+
+### FIELD_EMAIL_CONFIRMED
+
+    const FIELD_EMAIL_CONFIRMED = 'email_confirmed'
 
 
 

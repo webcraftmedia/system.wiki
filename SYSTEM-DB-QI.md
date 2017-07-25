@@ -1,7 +1,7 @@
 SYSTEM\DB\QI
 ===============
 
-
+QI Class provided by System to execute quick installation statements.
 
 
 
@@ -21,9 +21,10 @@ Methods
 
 ### QI
 
-    mixed SYSTEM\DB\QI::QI($dbinfo)
+    array SYSTEM\DB\QI::QI(\SYSTEM\DB\DBINFO $dbinfo)
 
-
+Executes stored action by calling either files_pgsql() or files_mysql()
+of inherting class
 
 
 
@@ -32,6 +33,6 @@ Methods
 
 
 #### Arguments
-* $dbinfo **mixed**
+* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
 
 

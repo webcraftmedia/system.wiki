@@ -1,7 +1,7 @@
 SYSTEM\autoload
 ===============
 
-
+autoload Class provided by System to Autoload Classes
 
 
 
@@ -21,7 +21,7 @@ Properties
 
     private mixed $files = array()
 
-
+array Registered Files Format array(class, namespace, file)
 
 
 
@@ -33,7 +33,7 @@ Properties
 
     private mixed $folders = array()
 
-
+array Registered Folders Format array(class, namespace, folder)
 
 
 
@@ -45,7 +45,7 @@ Properties
 
     private mixed $func = array()
 
-
+string Registered Func Format array(namespace, func)
 
 
 
@@ -59,9 +59,9 @@ Methods
 
 ### getClassFromFile
 
-    mixed SYSTEM\autoload::getClassFromFile($file)
+    string SYSTEM\autoload::getClassFromFile(string $file)
 
-
+Get the Classname of a File by removing its extension and containing folders.
 
 
 
@@ -70,15 +70,15 @@ Methods
 
 
 #### Arguments
-* $file **mixed**
+* $file **string** - &lt;p&gt;Filepath to be reduced to classname&lt;/p&gt;
 
 
 
 ### getClassNamespaceFromClass
 
-    mixed SYSTEM\autoload::getClassNamespaceFromClass($class)
+    array SYSTEM\autoload::getClassNamespaceFromClass(string $class)
 
-
+Seperates Class and Namespace of a combined string.
 
 
 
@@ -87,15 +87,17 @@ Methods
 
 
 #### Arguments
-* $class **mixed**
+* $class **string** - &lt;p&gt;Class including possible Namespaces&lt;/p&gt;
 
 
 
 ### autoload_
 
-    mixed SYSTEM\autoload::autoload_($class, $namespace)
+    boolean SYSTEM\autoload::autoload_(string $class, string $namespace)
 
-
+The autoload Feature. Searches within all registered file, folders and
+functions if a matching class can be found, respecting namespaces in the
+process.
 
 
 
@@ -104,16 +106,17 @@ Methods
 
 
 #### Arguments
-* $class **mixed**
-* $namespace **mixed**
+* $class **string** - &lt;p&gt;Class to be autoloaded&lt;/p&gt;
+* $namespace **string** - &lt;p&gt;Namespace of the Request&lt;/p&gt;
 
 
 
 ### registerFile
 
-    mixed SYSTEM\autoload::registerFile($file, $namespace)
+    null SYSTEM\autoload::registerFile(string $file, string $namespace)
 
-
+Registers a file to the autoload feature
+The file has to be named class.php
 
 
 
@@ -122,16 +125,18 @@ Methods
 
 
 #### Arguments
-* $file **mixed**
-* $namespace **mixed**
+* $file **string** - &lt;p&gt;Filepath to be autoloaded from&lt;/p&gt;
+* $namespace **string** - &lt;p&gt;Namespace of the File&lt;/p&gt;
 
 
 
 ### registerFolder
 
-    mixed SYSTEM\autoload::registerFolder($folder, $namespace)
+    null SYSTEM\autoload::registerFolder(string $folder, string $namespace)
 
-
+Registers a folder to the autoload feature
+All Classes within that Folder can  be loaded if
+the file is named: class.php
 
 
 
@@ -140,16 +145,16 @@ Methods
 
 
 #### Arguments
-* $folder **mixed**
-* $namespace **mixed**
+* $folder **string** - &lt;p&gt;Folderpath to be autoloaded from&lt;/p&gt;
+* $namespace **string** - &lt;p&gt;Namespace of the Folder&lt;/p&gt;
 
 
 
 ### registerFunc
 
-    mixed SYSTEM\autoload::registerFunc($func, $namespace)
+    null SYSTEM\autoload::registerFunc(string $func, string $namespace)
 
-
+Registers a function to the autoload feature
 
 
 
@@ -158,16 +163,16 @@ Methods
 
 
 #### Arguments
-* $func **mixed**
-* $namespace **mixed**
+* $func **string** - &lt;p&gt;Function to be &quot;autoloaded&quot;&lt;/p&gt;
+* $namespace **string** - &lt;p&gt;Namespace of the Function&lt;/p&gt;
 
 
 
 ### register_autoload
 
-    mixed SYSTEM\autoload::register_autoload()
+    null SYSTEM\autoload::register_autoload()
 
-
+Registers the Autoload Handler against the PHP Environment
 
 
 
@@ -179,48 +184,17 @@ Methods
 
 ### autoload
 
-    mixed SYSTEM\autoload::autoload($class)
+    boolean SYSTEM\autoload::autoload(string $class)
 
+Autoloads a class. This function is registered against the PHP Environment.
 
-
-
+It is called from PHP if a new class is required.
 
 * Visibility: **public**
 * This method is **static**.
 
 
 #### Arguments
-* $class **mixed**
-
-
-
-### file_extension
-
-    mixed SYSTEM\autoload::file_extension($filename)
-
-
-
-
-
-* Visibility: **private**
-* This method is **static**.
-
-
-#### Arguments
-* $filename **mixed**
-
-
-
-### autoload_all
-
-    mixed SYSTEM\autoload::autoload_all()
-
-
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
+* $class **string** - &lt;p&gt;Class to be autoloaded&lt;/p&gt;
 
 

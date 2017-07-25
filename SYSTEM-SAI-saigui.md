@@ -1,14 +1,13 @@
 SYSTEM\SAI\saigui
 ===============
 
-
+saigui Class provided by System to handle sai userinterface. Invoke (new saigui)-&gt;html()
 
 
 
 
 * Class name: saigui
 * Namespace: SYSTEM\SAI
-* Parent class: [SYSTEM\PAGE\Page](SYSTEM-PAGE-Page)
 
 
 
@@ -32,15 +31,13 @@ Methods
 
 ### html
 
-    mixed SYSTEM\PAGE\Page::html()
+    \SYSTEM\SAI\html SYSTEM\SAI\saigui::html()
 
-
+Generate the HTML for the SAI Userinterface
 
 
 
 * Visibility: **public**
-* This method is **abstract**.
-* This method is defined by [SYSTEM\PAGE\Page](SYSTEM-PAGE-Page)
 
 
 
