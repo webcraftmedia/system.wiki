@@ -1,182 +1,51 @@
 SYSTEM\FILES\files
 ===============
-
-Files Class provided by System to register folders and serve files.
-
-
-
-
-* Class name: files
-* Namespace: SYSTEM\FILES
-
-
-
-
-
-Properties
+* Class name:files
+* Namespace:SYSTEM\FILESProperties
 ----------
-
-
-### $folders
-
-    private mixed $folders = array()
-
-array Variable to store all registred file folders
+###$foldersprivate mixed $folders = array()
 
 
 
-* Visibility: **private**
-* This property is **static**.
-
-
-Methods
+* Visibility: **private*** This property is **static**.Methods
 -------
+###registerFoldermixed SYSTEM\FILES\files::registerFolder($path, $cat)
 
 
-### registerFolder
 
-    null SYSTEM\FILES\files::registerFolder(string $path, string $cat)
+* Visibility: **public*** This method is **static**.#### Arguments*$path **mixed***$cat **mixed**
+###getmixed SYSTEM\FILES\files::get($cat, $id, $returnasjson)
 
-Register a filefolder
 
 
+* Visibility: **public*** This method is **static**.#### Arguments*$cat **mixed***$id **mixed***$returnasjson **mixed**
+###putmixed SYSTEM\FILES\files::put($cat, $id, $contents)
 
-* Visibility: **public**
-* This method is **static**.
 
 
-#### Arguments
-* $path **string** - &lt;p&gt;Path of the Folder&lt;/p&gt;
-* $cat **string** - &lt;p&gt;Category to register that folder to&lt;/p&gt;
+* Visibility: **public*** This method is **static**.#### Arguments*$cat **mixed***$id **mixed***$contents **mixed**
+###deletemixed SYSTEM\FILES\files::delete($cat, $id)
 
 
 
-### get
+* Visibility: **public*** This method is **static**.#### Arguments*$cat **mixed***$id **mixed**
+###renamemixed SYSTEM\FILES\files::rename($cat, $id, $newid)
 
-    mixed SYSTEM\FILES\files::get(string $cat, string $id, boolean $returnasjson)
 
-Retrieve a File
 
+* Visibility: **public*** This method is **static**.#### Arguments*$cat **mixed***$id **mixed***$newid **mixed**
+###getFoldermixed SYSTEM\FILES\files::getFolder($folder)
 
 
-* Visibility: **public**
-* This method is **static**.
 
+* Visibility: **private*** This method is **static**.#### Arguments*$folder **mixed**
+###getURLmixed SYSTEM\FILES\files::getURL($cat, $id)
 
-#### Arguments
-* $cat **string** - &lt;p&gt;Category to query or null&lt;/p&gt;
-* $id **string** - &lt;p&gt;File to query or null&lt;/p&gt;
-* $returnasjson **boolean** - &lt;p&gt;Determines if you recieve Arrays or JSON results&lt;/p&gt;
 
 
+* Visibility: **public*** This method is **static**.#### Arguments*$cat **mixed***$id **mixed**
+###file_get_contents_chunkedmixed SYSTEM\FILES\files::file_get_contents_chunked($file, $chunk_size, $callback)
 
-### put
 
-    boolean SYSTEM\FILES\files::put(string $cat, string $id, \SYSTEM\FILES\ressource $contents)
 
-Move a uploaded File into a Directtory
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $cat **string** - &lt;p&gt;Category for the File&lt;/p&gt;
-* $id **string** - &lt;p&gt;ID for the File&lt;/p&gt;
-* $contents **SYSTEM\FILES\ressource** - &lt;p&gt;Uploaded File Ressource&lt;/p&gt;
-
-
-
-### delete
-
-    boolean SYSTEM\FILES\files::delete(string $cat, string $id)
-
-Delete a File
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $cat **string** - &lt;p&gt;Category of the File&lt;/p&gt;
-* $id **string** - &lt;p&gt;ID of the File&lt;/p&gt;
-
-
-
-### rename
-
-    boolean SYSTEM\FILES\files::rename(string $cat, string $id, string $newid)
-
-Rename a File
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $cat **string** - &lt;p&gt;Category of the File&lt;/p&gt;
-* $id **string** - &lt;p&gt;ID of the File&lt;/p&gt;
-* $newid **string** - &lt;p&gt;ID of the renamed File&lt;/p&gt;
-
-
-
-### getFolder
-
-    array SYSTEM\FILES\files::getFolder(string $folder)
-
-Returns the contents of a Folder
-
-
-
-* Visibility: **private**
-* This method is **static**.
-
-
-#### Arguments
-* $folder **string** - &lt;p&gt;Path to the Folder&lt;/p&gt;
-
-
-
-### getURL
-
-    string SYSTEM\FILES\files::getURL(string $cat, string $id)
-
-Returns a URL for a File
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $cat **string** - &lt;p&gt;Category of the File&lt;/p&gt;
-* $id **string** - &lt;p&gt;ID of the File&lt;/p&gt;
-
-
-
-### file_get_contents_chunked
-
-    boolean SYSTEM\FILES\files::file_get_contents_chunked(string $file, integer $chunk_size, \SYSTEM\FILES\function $callback)
-
-Returns Chunks of a File
-Callback: function($chunk,&$handle,$iteration)
-
-
-
-* Visibility: **private**
-* This method is **static**.
-
-
-#### Arguments
-* $file **string** - &lt;p&gt;Path of the File&lt;/p&gt;
-* $chunk_size **integer** - &lt;p&gt;Size of the Chunks&lt;/p&gt;
-* $callback **SYSTEM\FILES\function** - &lt;p&gt;Callback function which is called for every chunk&lt;/p&gt;
-
-
+* Visibility: **private*** This method is **static**.#### Arguments*$file **mixed***$chunk_size **mixed***$callback **mixed**

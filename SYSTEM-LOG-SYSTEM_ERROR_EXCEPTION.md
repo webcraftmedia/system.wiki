@@ -1,55 +1,16 @@
 SYSTEM\LOG\SYSTEM_ERROR_EXCEPTION
 ===============
-
-System Exception Class provided by System for logging all kinds of System Exceptions.
-
-All other error exception Classes are derived from this.
-
-
-* Class name: SYSTEM_ERROR_EXCEPTION
-* Namespace: SYSTEM\LOG
-* Parent class: ErrorException
-
-
-
-
-
-Properties
+* Class name:SYSTEM_ERROR_EXCEPTION
+* Namespace:SYSTEM\LOG* Parent class:ErrorExceptionProperties
 ----------
-
-
-### $logged
-
-    public mixed $logged = false
-
-bool Variable to store if the Exception was logged already
+###$loggedpublic mixed $logged = false
 
 
 
-* Visibility: **public**
-
-
-Methods
+* Visibility: **public**Methods
 -------
-
-
-### __construct
-
-    mixed SYSTEM\LOG\SYSTEM_ERROR_EXCEPTION::__construct(string $message, integer $code, integer $severity, string $filename, integer $lineno, \Exception $previous)
-
-Construct the Error
+###__constructmixed SYSTEM\LOG\SYSTEM_ERROR_EXCEPTION::__construct($message, $code, $severity, $filename, $lineno, $previous)
 
 
 
-* Visibility: **public**
-
-
-#### Arguments
-* $message **string** - &lt;p&gt;Error Message&lt;/p&gt;
-* $code **integer** - &lt;p&gt;Error Code&lt;/p&gt;
-* $severity **integer** - &lt;p&gt;Severity of the Error&lt;/p&gt;
-* $filename **string** - &lt;p&gt;Filename where the Error occurred&lt;/p&gt;
-* $lineno **integer** - &lt;p&gt;Line number where the Error occurred&lt;/p&gt;
-* $previous **Exception** - &lt;p&gt;Previous Error leading to this one.&lt;/p&gt;
-
-
+* Visibility: **public**#### Arguments*$message **mixed***$code **mixed***$severity **mixed***$filename **mixed***$lineno **mixed***$previous **mixed**

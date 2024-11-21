@@ -1,106 +1,41 @@
 SYSTEM\PAGE\ParensParser
 ===============
-
-ParensParser Class provided by System to parse Statestring.
-
-
-
-
-* Class name: ParensParser
-* Namespace: SYSTEM\PAGE
-
-
-
-
-
-Properties
+* Class name:ParensParser
+* Namespace:SYSTEM\PAGEProperties
 ----------
-
-
-### $stack
-
-    protected mixed $stack = null
-
-something to keep track of parens nesting
+###$stackprotected mixed $stack = null
 
 
 
 * Visibility: **protected**
-
-
-### $current
-
-    protected mixed $current = null
-
-current level
+###$currentprotected mixed $current = null
 
 
 
 * Visibility: **protected**
-
-
-### $string
-
-    protected mixed $string = null
-
-input string to parse
+###$stringprotected mixed $string = null
 
 
 
 * Visibility: **protected**
-
-
-### $position
-
-    protected mixed $position = null
-
-current character offset in string
+###$positionprotected mixed $position = null
 
 
 
 * Visibility: **protected**
-
-
-### $buffer_start
-
-    protected mixed $buffer_start = null
-
-start of text-buffer
+###$buffer_startprotected mixed $buffer_start = null
 
 
 
-* Visibility: **protected**
-
-
-Methods
+* Visibility: **protected**Methods
 -------
-
-
-### parse
-
-    array SYSTEM\PAGE\ParensParser::parse(string $string)
-
-Parse the given string and split by () brackets and |
+###parsemixed SYSTEM\PAGE\ParensParser::parse($string)
 
 
 
-* Visibility: **public**
-
-
-#### Arguments
-* $string **string** - &lt;p&gt;String to be parsed&lt;/p&gt;
-
-
-
-### push
-
-    null SYSTEM\PAGE\ParensParser::push()
-
-Internal Function to push onto the stack
+* Visibility: **public**#### Arguments*$string **mixed**
+###pushmixed SYSTEM\PAGE\ParensParser::push()
 
 
 
 * Visibility: **protected**
-
-
-

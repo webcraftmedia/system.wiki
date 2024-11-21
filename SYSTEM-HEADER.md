@@ -1,181 +1,60 @@
 SYSTEM\HEADER
 ===============
-
-HEADER Class provided by System Send HTML Headers
-
-
-
-
-* Class name: HEADER
-* Namespace: SYSTEM
-
-
-
-
-
-
-
-Methods
+* Class name:HEADER
+* Namespace:SYSTEMMethods
 -------
+###checkHeadermixed SYSTEM\HEADER::checkHeader()
 
 
-### checkHeader
 
-    boolean SYSTEM\HEADER::checkHeader()
+* Visibility: **private*** This method is **static**.
+###JSONmixed SYSTEM\HEADER::JSON()
 
-Check if Header was already sent
-Writes Warning into Database on failure if Database logging is enabled.
 
 
+* Visibility: **public*** This method is **static**.
+###PNGmixed SYSTEM\HEADER::PNG()
 
-* Visibility: **private**
-* This method is **static**.
 
 
+* Visibility: **public*** This method is **static**.
+###JPGmixed SYSTEM\HEADER::JPG()
 
 
-### available
 
-    boolean SYSTEM\HEADER::available(string $datatype)
+* Visibility: **public*** This method is **static**.
+###JPEGmixed SYSTEM\HEADER::JPEG()
 
-Check if a given Datatype has a handler within this class.
 
-Not Case sensitive.
 
-* Visibility: **public**
-* This method is **static**.
+* Visibility: **public*** This method is **static**.
+###GIFmixed SYSTEM\HEADER::GIF()
 
 
-#### Arguments
-* $datatype **string** - &lt;p&gt;Datatype to be checked eg. &#039;jpg&#039;&lt;/p&gt;
 
+* Visibility: **public*** This method is **static**.
+###JSmixed SYSTEM\HEADER::JS()
 
 
-### JSON
 
-    null SYSTEM\HEADER::JSON()
+* Visibility: **public*** This method is **static**.
+###CSSmixed SYSTEM\HEADER::CSS()
 
-Send JSON Headers, if Header was not sent yet
 
 
+* Visibility: **public*** This method is **static**.
+###LESSmixed SYSTEM\HEADER::LESS()
 
-* Visibility: **public**
-* This method is **static**.
 
 
+* Visibility: **public*** This method is **static**.
+###FILEmixed SYSTEM\HEADER::FILE($filename)
 
 
-### PNG
 
-    null SYSTEM\HEADER::PNG()
+* Visibility: **public*** This method is **static**.#### Arguments*$filename **mixed**
+###availablemixed SYSTEM\HEADER::available($datatype)
 
-Send PNG Headers, if Header was not sent yet
 
 
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### JPG
-
-    null SYSTEM\HEADER::JPG()
-
-Send JPG Headers, if Header was not sent yet
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### JPEG
-
-    null SYSTEM\HEADER::JPEG()
-
-Send JPEG Headers, if Header was not sent yet
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### GIF
-
-    null SYSTEM\HEADER::GIF()
-
-Send GIF Headers, if Header was not sent yet
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### JS
-
-    null SYSTEM\HEADER::JS()
-
-Send JS Headers, if Header was not sent yet
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### CSS
-
-    null SYSTEM\HEADER::CSS()
-
-Send CSS Headers, if Header was not sent yet
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### LESS
-
-    null SYSTEM\HEADER::LESS()
-
-Send LESS Headers, if Header was not sent yet
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### FILE
-
-    null SYSTEM\HEADER::FILE(string $filename)
-
-Send FILE(download) Headers, if Header was not sent yet
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $filename **string** - &lt;p&gt;Filename which should be transmitted with the Filetransfere&lt;/p&gt;
-
-
+* Visibility: **public*** This method is **static**.#### Arguments*$datatype **mixed**

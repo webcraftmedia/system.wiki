@@ -1,43 +1,12 @@
 SYSTEM\SAI\saigui
 ===============
-
-saigui Class provided by System to handle sai userinterface. Invoke (new saigui)-&gt;html()
-
-
-
-
-* Class name: saigui
-* Namespace: SYSTEM\SAI
-
-
-
-Constants
+* Class name:saigui
+* Namespace:SYSTEM\SAI* Parent class:[SYSTEM\PAGE\Page](SYSTEM-PAGE-Page)Constants
 ----------
-
-
-### SAI_MOD_POSTFIELD
-
-    const SAI_MOD_POSTFIELD = 'sai_mod'
-
-
-
-
-
-
-
-Methods
+###SAI_MOD_POSTFIELDconst SAI_MOD_POSTFIELD = 'sai_mod'Methods
 -------
-
-
-### html
-
-    \SYSTEM\SAI\html SYSTEM\SAI\saigui::html()
-
-Generate the HTML for the SAI Userinterface
+###htmlmixed SYSTEM\PAGE\Page::html()
 
 
 
-* Visibility: **public**
-
-
-
+* Visibility: **public*** This method is **abstract**.* This method is defined by[SYSTEM\PAGE\Page](SYSTEM-PAGE-Page)

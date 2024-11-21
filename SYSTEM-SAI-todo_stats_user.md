@@ -1,35 +1,10 @@
 SYSTEM\SAI\todo_stats_user
 ===============
-
-todo_stats_user Class provided by System to calculate ToDo user stats.
-
-
-
-
-* Class name: todo_stats_user
-* Namespace: SYSTEM\SAI
-* This class implements: [SYSTEM\SAI\todo_stats](SYSTEM-SAI-todo_stats)
-
-
-
-
-
-
-Methods
+* Class name:todo_stats_user
+* Namespace:SYSTEM\SAI* Parent class:[SYSTEM\SAI\todo_stats](SYSTEM-SAI-todo_stats)Methods
 -------
-
-
-### stats
-
-    \SYSTEM\SAI\todo_stats_data SYSTEM\SAI\todo_stats::stats()
-
-Calculate Function
+###statsmixed SYSTEM\SAI\todo_stats::stats()
 
 
 
-* Visibility: **public**
-* This method is **static**.
-* This method is defined by [SYSTEM\SAI\todo_stats](SYSTEM-SAI-todo_stats)
-
-
-
+* Visibility: **public*** This method is **static**.* This method is defined by[SYSTEM\SAI\todo_stats](SYSTEM-SAI-todo_stats)

@@ -1,82 +1,41 @@
 SYSTEM\SQL\setup
 ===============
-
-Setup Class provided by System to execute QIs defining sql files to be setup on the database
-
-
-
-
-* Class name: setup
-* Namespace: SYSTEM\SQL
-
-
-
-
-
-Properties
+* Class name:setup
+* Namespace:SYSTEM\SQLProperties
 ----------
-
-
-### $qis
-
-    private mixed $qis = array()
-
-array Registered QIs to be executed on setup
+###$qisprivate mixed $qis = array()
 
 
 
-* Visibility: **private**
-* This property is **static**.
-
-
-Methods
+* Visibility: **private*** This property is **static**.Methods
 -------
-
-
-### check_qi
-
-    boolean SYSTEM\SQL\setup::check_qi(string $qi)
-
-Check if a given QI classname is a valid QI
+###check_qimixed SYSTEM\SQL\setup::check_qi($qi)
 
 
 
-* Visibility: **private**
-* This method is **static**.
-
-
-#### Arguments
-* $qi **string** - &lt;p&gt;Classname of the QI&lt;/p&gt;
+* Visibility: **private*** This method is **static**.#### Arguments*$qi **mixed**
+###registermixed SYSTEM\SQL\setup::register($qi)
 
 
 
-### register
-
-    null SYSTEM\SQL\setup::register(string $qi)
-
-Register a given QI classname
+* Visibility: **public*** This method is **static**.#### Arguments*$qi **mixed**
+###checkmixed SYSTEM\SQL\setup::check()
 
 
 
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $qi **string** - &lt;p&gt;Classname of the QI&lt;/p&gt;
+* Visibility: **public*** This method is **static**.
+###deletemixed SYSTEM\SQL\setup::delete()
 
 
 
-### install
-
-    array SYSTEM\SQL\setup::install()
-
-Execute all registered QIs installing the Database
+* Visibility: **public*** This method is **static**.
+###backupmixed SYSTEM\SQL\setup::backup()
 
 
 
-* Visibility: **public**
-* This method is **static**.
+* Visibility: **public*** This method is **static**.
+###installmixed SYSTEM\SQL\setup::install()
 
 
 
+* Visibility: **public*** This method is **static**.

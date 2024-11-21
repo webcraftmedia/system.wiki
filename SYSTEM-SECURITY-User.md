@@ -1,97 +1,61 @@
 SYSTEM\SECURITY\User
 ===============
-
-User Class provided by System to manage website user session values
-
-
-
-
-* Class name: User
-* Namespace: SYSTEM\SECURITY
-
-
-
-
-
-Properties
+* Class name:User
+* Namespace:SYSTEM\SECURITYProperties
 ----------
-
-
-### $id
-
-    public mixed $id = NULL
-
-int user id
+###$idpublic mixed $id = NULL
 
 
 
 * Visibility: **public**
-
-
-### $username
-
-    public mixed $username = NULL
-
-string username
+###$usernamepublic mixed $username = NULL
 
 
 
 * Visibility: **public**
-
-
-### $email
-
-    public mixed $email = NULL
-
-string email
+###$emailpublic mixed $email = NULL
 
 
 
 * Visibility: **public**
-
-
-### $joindate
-
-    public mixed $joindate = NULL
-
-int user join date
+###$creationDatepublic mixed $creationDate = NULL
 
 
 
 * Visibility: **public**
-
-
-### $last_active
-
-    public mixed $last_active = NULL
-
-int users last active
+###$lastLoginDatepublic mixed $lastLoginDate = NULL
 
 
 
 * Visibility: **public**
-
-
-### $locale
-
-    public mixed $locale = NULL
-
-string users language
+###$lastLoginIPpublic mixed $lastLoginIP = NULL
 
 
 
 * Visibility: **public**
-
-
-### $email_confirmed
-
-    public mixed $email_confirmed = NULL
-
-bool users email confirm status
+###$passwordWrongCountpublic mixed $passwordWrongCount = NULL
 
 
 
 * Visibility: **public**
+###$rightspublic mixed $rights = NULL
 
 
 
+* Visibility: **public**
+###$localepublic mixed $locale = NULL
+
+
+
+* Visibility: **public**
+###$base_urlpublic mixed $base_url = NULL
+
+
+
+* Visibility: **public**Methods
+-------
+###__constructmixed SYSTEM\SECURITY\User::__construct($id, $username, $email, $creationDate, $lastLoginDate, $lastLoginIP, $passwordWrongCount, $rights, $locale, $base_url)
+
+
+
+* Visibility: **public**#### Arguments*$id **mixed***$username **mixed***$email **mixed***$creationDate **mixed***$lastLoginDate **mixed***$lastLoginIP **mixed***$passwordWrongCount **mixed***$rights **mixed***$locale **mixed***$base_url **mixed**

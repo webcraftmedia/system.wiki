@@ -1,38 +1,15 @@
 SYSTEM\LOG\error_handler
 ===============
-
-Error handler Interface provided by System to derive your own loghandlers from.
-
-
-
-
-* Interface name: error_handler
-* Namespace: SYSTEM\LOG
-* This is an **interface**
-
-
-
-
-
-
-Methods
+* Class name:error_handler
+* Namespace:SYSTEM\LOGMethods
 -------
-
-
-### CALL
-
-    boolean SYSTEM\LOG\error_handler::CALL(\Exception $E, boolean $thrown)
-
-Call function to handle exceptions
+###MASKmixed SYSTEM\LOG\error_handler::MASK()
 
 
 
-* Visibility: **public**
-* This method is **static**.
+* Visibility: **public*** This method is **static**.
+###CALLmixed SYSTEM\LOG\error_handler::CALL(\Exception $E, $thrown)
 
 
-#### Arguments
-* $E **Exception** - &lt;p&gt;Thrown Execption to be handled&lt;/p&gt;
-* $thrown **boolean** - &lt;p&gt;Was the Exception thrown?&lt;/p&gt;
 
-
+* Visibility: **public*** This method is **static**.#### Arguments*$E **Exception***$thrown **mixed**

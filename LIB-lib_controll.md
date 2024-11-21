@@ -1,82 +1,26 @@
 LIB\lib_controll
 ===============
-
-lib_controll Class provided by System to register libs.
-
-
-
-
-* Class name: lib_controll
-* Namespace: LIB
-
-
-
-
-
-Properties
+* Class name:lib_controll
+* Namespace:LIBProperties
 ----------
-
-
-### $libs
-
-    private mixed $libs = array()
-
-array Variable to store all registred libs
+###$libsprivate mixed $libs = array()
 
 
 
-* Visibility: **private**
-* This property is **static**.
-
-
-Methods
+* Visibility: **private*** This property is **static**.Methods
 -------
-
-
-### check_lib
-
-    boolean LIB\lib_controll::check_lib(string $lib)
-
-Check if given class is a valid lib
+###check_libmixed LIB\lib_controll::check_lib($lib)
 
 
 
-* Visibility: **private**
-* This method is **static**.
-
-
-#### Arguments
-* $lib **string** - &lt;p&gt;Lib Class&lt;/p&gt;
+* Visibility: **private*** This method is **static**.#### Arguments*$lib **mixed**
+###registermixed LIB\lib_controll::register($classname)
 
 
 
-### register
-
-    null LIB\lib_controll::register(string $classname)
-
-Register given class as lib
+* Visibility: **public*** This method is **static**.#### Arguments*$classname **mixed**
+###allmixed LIB\lib_controll::all()
 
 
 
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $classname **string** - &lt;p&gt;Lib Class&lt;/p&gt;
-
-
-
-### all
-
-    array LIB\lib_controll::all()
-
-Get all registered libs available
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
+* Visibility: **public*** This method is **static**.

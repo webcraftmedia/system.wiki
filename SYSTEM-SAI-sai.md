@@ -1,182 +1,61 @@
 SYSTEM\SAI\sai
 ===============
-
-sai Class provided by System to register and manage saimods
-
-
-
-
-* Class name: sai
-* Namespace: SYSTEM\SAI
-
-
-
-
-
-Properties
+* Class name:sai
+* Namespace:SYSTEM\SAIProperties
 ----------
-
-
-### $module_start
-
-    private mixed $module_start = '\SYSTEM\SAI\saistart_sys_sai'
-
-string Classname of the Module which should be loaded at start
+###$module_startprivate mixed $module_start = '\SYSTEM\SAI\saistart_sys_sai'
 
 
 
-* Visibility: **private**
-* This property is **static**.
-
-
-### $modules
-
-    private mixed $modules = array()
-
-array Classnames of all registered Sai user Modules
+* Visibility: **private*** This property is **static**.
+###$modulesprivate mixed $modules = array()
 
 
 
-* Visibility: **private**
-* This property is **static**.
-
-
-### $modules_sys
-
-    private mixed $modules_sys = array()
-
-array Classnames of all registered Sai system Modules
+* Visibility: **private*** This property is **static**.
+###$modules_sysprivate mixed $modules_sys = array()
 
 
 
-* Visibility: **private**
-* This property is **static**.
-
-
-Methods
+* Visibility: **private*** This property is **static**.Methods
 -------
+###check_modulemixed SYSTEM\SAI\sai::check_module($module)
 
 
-### check_module
 
-    boolean SYSTEM\SAI\sai::check_module(string $module)
+* Visibility: **private*** This method is **static**.#### Arguments*$module **mixed**
+###register_startmixed SYSTEM\SAI\sai::register_start($module)
 
-Check if a given SaiModuleClass is valid
 
 
+* Visibility: **public*** This method is **static**.#### Arguments*$module **mixed**
+###registermixed SYSTEM\SAI\sai::register($module)
 
-* Visibility: **private**
-* This method is **static**.
 
 
-#### Arguments
-* $module **string** - &lt;p&gt;Classname of the Module to be checked&lt;/p&gt;
+* Visibility: **public*** This method is **static**.#### Arguments*$module **mixed**
+###register_sysmixed SYSTEM\SAI\sai::register_sys($module)
 
 
 
-### register_start
+* Visibility: **public*** This method is **static**.#### Arguments*$module **mixed**
+###getStartModulemixed SYSTEM\SAI\sai::getStartModule()
 
-    null SYSTEM\SAI\sai::register_start(string $module)
 
-Sets the Sai Startmodule
 
+* Visibility: **public*** This method is **static**.
+###getModulesmixed SYSTEM\SAI\sai::getModules()
 
 
-* Visibility: **public**
-* This method is **static**.
 
+* Visibility: **public*** This method is **static**.
+###getSysModulesmixed SYSTEM\SAI\sai::getSysModules()
 
-#### Arguments
-* $module **string** - &lt;p&gt;Classname of the Module to be Startmodule&lt;/p&gt;
 
 
+* Visibility: **public*** This method is **static**.
+###getAllModulesmixed SYSTEM\SAI\sai::getAllModules()
 
-### register
 
-    null SYSTEM\SAI\sai::register(string $module)
 
-Register a Sai user Module
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $module **string** - &lt;p&gt;Classname of the Module&lt;/p&gt;
-
-
-
-### register_sys
-
-    null SYSTEM\SAI\sai::register_sys(string $module)
-
-Register a Sai system Module
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $module **string** - &lt;p&gt;Classname of the Module&lt;/p&gt;
-
-
-
-### getStartModule
-
-    string SYSTEM\SAI\sai::getStartModule()
-
-Get the classname of the Startmodule
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### getModules
-
-    array SYSTEM\SAI\sai::getModules()
-
-Get all classnames of the registered user saimods
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### getSysModules
-
-    array SYSTEM\SAI\sai::getSysModules()
-
-Get all classnames of the registered system saimods
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### getAllModules
-
-    array SYSTEM\SAI\sai::getAllModules()
-
-Get all classnames of all the registered saimods
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
+* Visibility: **public*** This method is **static**.

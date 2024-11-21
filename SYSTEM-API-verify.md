@@ -1,258 +1,70 @@
 SYSTEM\API\verify
 ===============
-
-API default verify Class for Parameter validation
-
-
-
-
-* Class name: verify
-* Namespace: SYSTEM\API
-
-
-
-
-
-
-
-Methods
+* Class name:verify
+* Namespace:SYSTEM\APIMethods
 -------
+###ALLmixed SYSTEM\API\verify::ALL($param)
 
 
-### ALL
 
-    boolean SYSTEM\API\verify::ALL(mixed $param)
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###UINTmixed SYSTEM\API\verify::UINT($param)
 
-Verify All - everything is allowed
 
 
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###UINT0mixed SYSTEM\API\verify::UINT0($param)
 
-* Visibility: **public**
-* This method is **static**.
 
 
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###INTmixed SYSTEM\API\verify::INT($param)
 
 
 
-### UINT
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###TIMEUNIXmixed SYSTEM\API\verify::TIMEUNIX($param)
 
-    boolean SYSTEM\API\verify::UINT(mixed $param)
 
-Verify UINT - Positive Integer excluding 0
 
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###DATEmixed SYSTEM\API\verify::DATE($param)
 
 
-* Visibility: **public**
-* This method is **static**.
 
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###STRINGmixed SYSTEM\API\verify::STRING($param)
 
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
 
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###BOOLmixed SYSTEM\API\verify::BOOL($param)
 
-### UINT0
 
-    boolean SYSTEM\API\verify::UINT0(mixed $param)
 
-Verify UINT0 - Positive Integer including 0
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###FLOATmixed SYSTEM\API\verify::FLOAT($param)
 
 
 
-* Visibility: **public**
-* This method is **static**.
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###JSONmixed SYSTEM\API\verify::JSON($param)
 
 
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
 
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###ARYmixed SYSTEM\API\verify::ARY($param)
 
 
-### INT
 
-    boolean SYSTEM\API\verify::INT(mixed $param)
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###LANGmixed SYSTEM\API\verify::LANG($param)
 
-Verify INT - all integers
 
 
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**
+###RESULTmixed SYSTEM\API\verify::RESULT($param)
 
-* Visibility: **public**
-* This method is **static**.
 
 
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
-
-
-
-### TIMEUNIX
-
-    boolean SYSTEM\API\verify::TIMEUNIX(mixed $param)
-
-Verify TIMEUNIX - unixtimestamp number
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
-
-
-
-### DATE
-
-    boolean SYSTEM\API\verify::DATE(mixed $param)
-
-Verify DATE - string parseable as date
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
-
-
-
-### STRING
-
-    boolean SYSTEM\API\verify::STRING(mixed $param)
-
-Verify STRING - allow every string - thats all
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
-
-
-
-### BOOL
-
-    boolean SYSTEM\API\verify::BOOL(mixed $param)
-
-Verify BOOL - allow booleans
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
-
-
-
-### FLOAT
-
-    boolean SYSTEM\API\verify::FLOAT(mixed $param)
-
-Verify FLOAT - every float value
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
-
-
-
-### JSON
-
-    boolean SYSTEM\API\verify::JSON(mixed $param)
-
-Verify JSON - JSON format check
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
-
-
-
-### ARY
-
-    boolean SYSTEM\API\verify::ARY(mixed $param)
-
-Verify ARY - array check
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
-
-
-
-### LANG
-
-    boolean SYSTEM\API\verify::LANG(mixed $param)
-
-Verify LANG - verify supported languages
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
-
-
-
-### RESULT
-
-    boolean SYSTEM\API\verify::RESULT(mixed $param)
-
-Verify RESULT - verify possible resulttypes
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
-
-
-
-### EMAIL
-
-    boolean SYSTEM\API\verify::EMAIL(mixed $param)
-
-Verify EMAIL - verify email
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $param **mixed** - &lt;p&gt;Input Paramter&lt;/p&gt;
-
-
+* Visibility: **public*** This method is **static**.#### Arguments*$param **mixed**

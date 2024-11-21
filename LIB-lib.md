@@ -1,77 +1,25 @@
 LIB\lib
 ===============
-
-Lib Class provided by System to define API to load libs.
-
-
-
-
-* Class name: lib
-* Namespace: LIB
-* This is an **abstract** class
-
-
-
-
-
-
-
-Methods
+* Class name:lib
+* Namespace:LIB* This is an **abstract** classMethods
 -------
-
-
-### php
-
-    boolean LIB\lib::php()
-
-Call php lib include
+###phpmixed LIB\lib::php()
 
 
 
-* Visibility: **public**
-* This method is **static**.
+* Visibility: **public*** This method is **static**.
+###cssmixed LIB\lib::css()
 
 
 
-
-### css
-
-    string LIB\lib::css()
-
-Call css lib include
+* Visibility: **public*** This method is **static**.
+###jsmixed LIB\lib::js()
 
 
 
-* Visibility: **public**
-* This method is **static**.
+* Visibility: **public*** This method is **static**.
+###versionmixed LIB\lib::version()
 
 
 
-
-### js
-
-    string LIB\lib::js()
-
-Call js lib include
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### version
-
-    string LIB\lib::version()
-
-Default Version for every lib if not overritten by derived class
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
+* Visibility: **public*** This method is **static**.

@@ -1,64 +1,21 @@
 INFO
 ===============
-
-Info Log Class provided by System for logging Infos.
-
-All other log Classes are derived from this.
-
-
-* Class name: INFO
-* Namespace: 
-* Parent class: [SYSTEM\LOG\INFO](SYSTEM-LOG-INFO)
-
-
-
-
-
-Properties
+* Class name:INFO
+* Namespace:* Parent class:[SYSTEM\LOG\INFO](SYSTEM-LOG-INFO)Properties
 ----------
-
-
-### $logged
-
-    public mixed $logged = false
-
-bool Variable to store if the Exception was logged already
+###$loggedpublic mixed $logged = false
 
 
 
 * Visibility: **public**
-
-
-### $todo_logged
-
-    public mixed $todo_logged = false
-
-bool Variable to store if the Exceptions was logged as Todo
+###$todo_loggedpublic mixed $todo_logged = false
 
 
 
-* Visibility: **public**
-
-
-Methods
+* Visibility: **public**Methods
 -------
-
-
-### __construct
-
-    mixed SYSTEM\LOG\SYSTEM_EXCEPTION::__construct(string $message, integer $code, \Exception $previous)
-
-Construct the Error
+###__constructmixed SYSTEM\LOG\SYSTEM_EXCEPTION::__construct($message, $code, $previous)
 
 
 
-* Visibility: **public**
-* This method is defined by [SYSTEM\LOG\SYSTEM_EXCEPTION](SYSTEM-LOG-SYSTEM_EXCEPTION)
-
-
-#### Arguments
-* $message **string** - &lt;p&gt;Error Message&lt;/p&gt;
-* $code **integer** - &lt;p&gt;Error Code&lt;/p&gt;
-* $previous **Exception** - &lt;p&gt;Previous Error leading to this one.&lt;/p&gt;
-
-
+* Visibility: **public*** This method is defined by[SYSTEM\LOG\SYSTEM_EXCEPTION](SYSTEM-LOG-SYSTEM_EXCEPTION)#### Arguments*$message **mixed***$code **mixed***$previous **mixed**

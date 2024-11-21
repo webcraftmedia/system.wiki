@@ -1,76 +1,20 @@
 SYSTEM\HTML\html
 ===============
-
-HTML Class provided by System to generate common HTML tags.
-
-
-
-
-* Class name: html
-* Namespace: SYSTEM\HTML
-
-
-
-
-
-
-
-Methods
+* Class name:html
+* Namespace:SYSTEM\HTMLMethods
 -------
-
-
-### link
-
-    string SYSTEM\HTML\html::link(string $href, string $rel, string $type)
-
-Generate <link> tag
+###linkmixed SYSTEM\HTML\html::link($href, $rel, $type)
 
 
 
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $href **string** - &lt;p&gt;href attribute&lt;/p&gt;
-* $rel **string** - &lt;p&gt;rel attribute&lt;/p&gt;
-* $type **string** - &lt;p&gt;type attribute&lt;/p&gt;
+* Visibility: **public*** This method is **static**.#### Arguments*$href **mixed***$rel **mixed***$type **mixed**
+###scriptmixed SYSTEM\HTML\html::script($src, $type, $rel, $language, $script)
 
 
 
-### script
-
-    string SYSTEM\HTML\html::script(string $src, string $type, string $rel, string $script)
-
-Generate <script> tag
+* Visibility: **public*** This method is **static**.#### Arguments*$src **mixed***$type **mixed***$rel **mixed***$language **mixed***$script **mixed**
+###stylemixed SYSTEM\HTML\html::style($style)
 
 
 
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $src **string** - &lt;p&gt;src attribute&lt;/p&gt;
-* $type **string** - &lt;p&gt;type attribute&lt;/p&gt;
-* $rel **string** - &lt;p&gt;rel attribute&lt;/p&gt;
-* $script **string** - &lt;p&gt;script contents&lt;/p&gt;
-
-
-
-### style
-
-    string SYSTEM\HTML\html::style(string $style)
-
-Generate <style> tag
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $style **string** - &lt;p&gt;style contents&lt;/p&gt;
-
-
+* Visibility: **public*** This method is **static**.#### Arguments*$style **mixed**

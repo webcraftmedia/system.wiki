@@ -1,200 +1,71 @@
 SYSTEM\autoload
 ===============
-
-autoload Class provided by System to Autoload Classes
-
-
-
-
-* Class name: autoload
-* Namespace: SYSTEM
-
-
-
-
-
-Properties
+* Class name:autoload
+* Namespace:SYSTEMProperties
 ----------
-
-
-### $files
-
-    private mixed $files = array()
-
-array Registered Files Format array(class, namespace, file)
+###$filesprivate mixed $files = array()
 
 
 
-* Visibility: **private**
-* This property is **static**.
-
-
-### $folders
-
-    private mixed $folders = array()
-
-array Registered Folders Format array(class, namespace, folder)
+* Visibility: **private*** This property is **static**.
+###$foldersprivate mixed $folders = array()
 
 
 
-* Visibility: **private**
-* This property is **static**.
-
-
-### $func
-
-    private mixed $func = array()
-
-string Registered Func Format array(namespace, func)
+* Visibility: **private*** This property is **static**.
+###$funcprivate mixed $func = array()
 
 
 
-* Visibility: **private**
-* This property is **static**.
-
-
-Methods
+* Visibility: **private*** This property is **static**.Methods
 -------
+###getClassFromFilemixed SYSTEM\autoload::getClassFromFile($file)
 
 
-### getClassFromFile
 
-    string SYSTEM\autoload::getClassFromFile(string $file)
+* Visibility: **private*** This method is **static**.#### Arguments*$file **mixed**
+###getClassNamespaceFromClassmixed SYSTEM\autoload::getClassNamespaceFromClass($class)
 
-Get the Classname of a File by removing its extension and containing folders.
 
 
+* Visibility: **private*** This method is **static**.#### Arguments*$class **mixed**
+###autoload_mixed SYSTEM\autoload::autoload_($class, $namespace)
 
-* Visibility: **private**
-* This method is **static**.
 
 
-#### Arguments
-* $file **string** - &lt;p&gt;Filepath to be reduced to classname&lt;/p&gt;
+* Visibility: **private*** This method is **static**.#### Arguments*$class **mixed***$namespace **mixed**
+###registerFilemixed SYSTEM\autoload::registerFile($file, $namespace)
 
 
 
-### getClassNamespaceFromClass
+* Visibility: **public*** This method is **static**.#### Arguments*$file **mixed***$namespace **mixed**
+###registerFoldermixed SYSTEM\autoload::registerFolder($folder, $namespace)
 
-    array SYSTEM\autoload::getClassNamespaceFromClass(string $class)
 
-Seperates Class and Namespace of a combined string.
 
+* Visibility: **public*** This method is **static**.#### Arguments*$folder **mixed***$namespace **mixed**
+###registerFuncmixed SYSTEM\autoload::registerFunc($func, $namespace)
 
 
-* Visibility: **private**
-* This method is **static**.
 
+* Visibility: **public*** This method is **static**.#### Arguments*$func **mixed***$namespace **mixed**
+###register_autoloadmixed SYSTEM\autoload::register_autoload()
 
-#### Arguments
-* $class **string** - &lt;p&gt;Class including possible Namespaces&lt;/p&gt;
 
 
+* Visibility: **public*** This method is **static**.
+###autoloadmixed SYSTEM\autoload::autoload($class)
 
-### autoload_
 
-    boolean SYSTEM\autoload::autoload_(string $class, string $namespace)
 
-The autoload Feature. Searches within all registered file, folders and
-functions if a matching class can be found, respecting namespaces in the
-process.
+* Visibility: **public*** This method is **static**.#### Arguments*$class **mixed**
+###file_extensionmixed SYSTEM\autoload::file_extension($filename)
 
 
 
-* Visibility: **private**
-* This method is **static**.
+* Visibility: **private*** This method is **static**.#### Arguments*$filename **mixed**
+###autoload_allmixed SYSTEM\autoload::autoload_all()
 
 
-#### Arguments
-* $class **string** - &lt;p&gt;Class to be autoloaded&lt;/p&gt;
-* $namespace **string** - &lt;p&gt;Namespace of the Request&lt;/p&gt;
 
-
-
-### registerFile
-
-    null SYSTEM\autoload::registerFile(string $file, string $namespace)
-
-Registers a file to the autoload feature
-The file has to be named class.php
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $file **string** - &lt;p&gt;Filepath to be autoloaded from&lt;/p&gt;
-* $namespace **string** - &lt;p&gt;Namespace of the File&lt;/p&gt;
-
-
-
-### registerFolder
-
-    null SYSTEM\autoload::registerFolder(string $folder, string $namespace)
-
-Registers a folder to the autoload feature
-All Classes within that Folder can  be loaded if
-the file is named: class.php
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $folder **string** - &lt;p&gt;Folderpath to be autoloaded from&lt;/p&gt;
-* $namespace **string** - &lt;p&gt;Namespace of the Folder&lt;/p&gt;
-
-
-
-### registerFunc
-
-    null SYSTEM\autoload::registerFunc(string $func, string $namespace)
-
-Registers a function to the autoload feature
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $func **string** - &lt;p&gt;Function to be &quot;autoloaded&quot;&lt;/p&gt;
-* $namespace **string** - &lt;p&gt;Namespace of the Function&lt;/p&gt;
-
-
-
-### register_autoload
-
-    null SYSTEM\autoload::register_autoload()
-
-Registers the Autoload Handler against the PHP Environment
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### autoload
-
-    boolean SYSTEM\autoload::autoload(string $class)
-
-Autoloads a class. This function is registered against the PHP Environment.
-
-It is called from PHP if a new class is required.
-
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $class **string** - &lt;p&gt;Class to be autoloaded&lt;/p&gt;
-
-
+* Visibility: **public*** This method is **static**.

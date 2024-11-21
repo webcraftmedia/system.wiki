@@ -1,84 +1,28 @@
 SYSTEM\LOG\JsonResult
 ===============
-
-JsonResult Class provided by System to return Data as JSON or MSGPACK.
-
-
-
-
-* Class name: JsonResult
-* Namespace: SYSTEM\LOG
-
-
-
-
-
-
-
-Methods
+* Class name:JsonResult
+* Namespace:SYSTEM\LOG* Parent class:[SYSTEM\LOG\AbstractResult](SYSTEM-LOG-AbstractResult)Constants
+----------
+###JSONRESULT_OKconst JSONRESULT_OK = true
+###JSONRESULT_ERRORconst JSONRESULT_ERROR = falseMethods
 -------
-
-
-### toString
-
-    string SYSTEM\LOG\JsonResult::toString(array $json_array, boolean $status, integer $start_time)
-
-Retun JsonResult with data given by array
+###toStringmixed SYSTEM\LOG\AbstractResult::toString($json_array, $status, $start_time)
 
 
 
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $json_array **array** - &lt;p&gt;Data which should be included in the JSOn Result.&lt;/p&gt;
-* $status **boolean** - &lt;p&gt;true or false depending on success&lt;/p&gt;
-* $start_time **integer** - &lt;p&gt;To calculate Querytime - if Null System time is used.&lt;/p&gt;
+* Visibility: **public*** This method is **static**.* This method is defined by[SYSTEM\LOG\AbstractResult](SYSTEM-LOG-AbstractResult)#### Arguments*$json_array **mixed***$status **mixed***$start_time **mixed**
+###errormixed SYSTEM\LOG\AbstractResult::error(\Exception $e)
 
 
 
-### error
-
-    string SYSTEM\LOG\JsonResult::error(\Exception $e)
-
-Retun JsonResult for given Exception
+* Visibility: **public*** This method is **static**.* This method is defined by[SYSTEM\LOG\AbstractResult](SYSTEM-LOG-AbstractResult)#### Arguments*$e **Exception**
+###okmixed SYSTEM\LOG\AbstractResult::ok()
 
 
 
-* Visibility: **public**
-* This method is **static**.
-
-
-#### Arguments
-* $e **Exception** - &lt;p&gt;Exception to be convered.&lt;/p&gt;
+* Visibility: **public*** This method is **static**.* This method is defined by[SYSTEM\LOG\AbstractResult](SYSTEM-LOG-AbstractResult)
+###failmixed SYSTEM\LOG\JsonResult::fail()
 
 
 
-### ok
-
-    string SYSTEM\LOG\JsonResult::ok()
-
-Retun JsonResult with success status
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
-
-### fail
-
-    string SYSTEM\LOG\JsonResult::fail()
-
-Retun JsonResult with failure status
-
-
-
-* Visibility: **public**
-* This method is **static**.
-
-
-
+* Visibility: **public*** This method is **static**.

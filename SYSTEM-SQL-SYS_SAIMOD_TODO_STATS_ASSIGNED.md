@@ -1,125 +1,35 @@
 SYSTEM\SQL\SYS_SAIMOD_TODO_STATS_ASSIGNED
 ===============
-
-QQ to get analytics of all assigned system_todo entrys
-
-
-
-
-* Class name: SYS_SAIMOD_TODO_STATS_ASSIGNED
-* Namespace: SYSTEM\SQL
-* Parent class: [SYSTEM\DB\QP](SYSTEM-DB-QP)
-
-
-
-
-
-
-
-Methods
+* Class name:SYS_SAIMOD_TODO_STATS_ASSIGNED
+* Namespace:SYSTEM\SQL* Parent class:[SYSTEM\DB\QP](SYSTEM-DB-QP)Methods
 -------
-
-
-### get_class
-
-    string SYSTEM\SQL\SYS_SAIMOD_TODO_STATS_ASSIGNED::get_class()
-
-Get Classname of the QQ
+###get_classmixed SYSTEM\SQL\SYS_SAIMOD_TODO_STATS_ASSIGNED::get_class()
 
 
 
-* Visibility: **public**
-* This method is **static**.
+* Visibility: **public*** This method is **static**.
+###mysqlmixed SYSTEM\SQL\SYS_SAIMOD_TODO_STATS_ASSIGNED::mysql()
 
 
 
-
-### mysql
-
-    string SYSTEM\SQL\SYS_SAIMOD_TODO_STATS_ASSIGNED::mysql()
-
-Get QQs MYSQL Query String
+* Visibility: **public*** This method is **static**.
+###QQmixed SYSTEM\DB\QP::QQ($params, $dbinfo)
 
 
 
-* Visibility: **public**
-* This method is **static**.
+* Visibility: **public*** This method is **static**.* This method is defined by[SYSTEM\DB\QP](SYSTEM-DB-QP)#### Arguments*$params **mixed***$dbinfo **mixed**
+###QAmixed SYSTEM\DB\QP::QA($params, $dbinfo)
 
 
 
-
-### QQ
-
-    \SYSTEM\DB\Result SYSTEM\DB\QP::QQ(array $params, \SYSTEM\DB\DBINFO $dbinfo)
-
-Executes stored action and return Database Object
+* Visibility: **public*** This method is **static**.* This method is defined by[SYSTEM\DB\QP](SYSTEM-DB-QP)#### Arguments*$params **mixed***$dbinfo **mixed**
+###Q1mixed SYSTEM\DB\QP::Q1($params, $dbinfo)
 
 
 
-* Visibility: **public**
-* This method is **static**.
-* This method is defined by [SYSTEM\DB\QP](SYSTEM-DB-QP)
-
-
-#### Arguments
-* $params **array** - &lt;p&gt;Parameter passed to the prepare-query&lt;/p&gt;
-* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
+* Visibility: **public*** This method is **static**.* This method is defined by[SYSTEM\DB\QP](SYSTEM-DB-QP)#### Arguments*$params **mixed***$dbinfo **mixed**
+###QImixed SYSTEM\DB\QP::QI($params, $dbinfo)
 
 
 
-### QA
-
-    array SYSTEM\DB\QP::QA(array $params, \SYSTEM\DB\DBINFO $dbinfo)
-
-Executes stored action and return all Data found
-
-
-
-* Visibility: **public**
-* This method is **static**.
-* This method is defined by [SYSTEM\DB\QP](SYSTEM-DB-QP)
-
-
-#### Arguments
-* $params **array** - &lt;p&gt;Parameter passed to the prepare-query&lt;/p&gt;
-* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
-
-
-
-### Q1
-
-    array SYSTEM\DB\QP::Q1(array $params, \SYSTEM\DB\DBINFO $dbinfo)
-
-Executes stored action and return one line of Data found
-
-
-
-* Visibility: **public**
-* This method is **static**.
-* This method is defined by [SYSTEM\DB\QP](SYSTEM-DB-QP)
-
-
-#### Arguments
-* $params **array** - &lt;p&gt;Parameter passed to the prepare-query&lt;/p&gt;
-* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
-
-
-
-### QI
-
-    boolean SYSTEM\DB\QP::QI(array $params, \SYSTEM\DB\DBINFO $dbinfo)
-
-Executes stored action and return Database Result Object.
-
-Use this function if the Result is either true or false (update/delete/insert)
-
-* Visibility: **public**
-* This method is **static**.
-* This method is defined by [SYSTEM\DB\QP](SYSTEM-DB-QP)
-
-
-#### Arguments
-* $params **array** - &lt;p&gt;Parameter passed to the prepare-query&lt;/p&gt;
-* $dbinfo **SYSTEM\DB\DBINFO** - &lt;p&gt;Database Info or Null for Default DB&lt;/p&gt;
-
-
+* Visibility: **public*** This method is **static**.* This method is defined by[SYSTEM\DB\QP](SYSTEM-DB-QP)#### Arguments*$params **mixed***$dbinfo **mixed**
